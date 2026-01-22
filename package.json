@@ -1,0 +1,8 @@
+{
+  "name": "sodevs-game-launcher",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "libs/*"
+  ]
+}

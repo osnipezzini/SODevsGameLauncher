@@ -1,0 +1,11 @@
+{
+  "name": "shared-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "devDependencies": {
+    "@tauri-apps/api": "^2.1.0",
+    "vue": "^3.4.0",
+    "vue-i18n": "^9.9.0"
+  }
+}
