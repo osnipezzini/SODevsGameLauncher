@@ -23,8 +23,7 @@ const i18n = createI18n({
     fallbackLocale: 'en',
     messages: {
         en,
-        'pt-BR': br,
-        'pt': br
+        'pt-BR': br
     }
 });
 
