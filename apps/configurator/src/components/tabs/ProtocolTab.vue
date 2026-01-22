@@ -8,7 +8,7 @@
           :options="translatedModeOptions" 
           :label="$t('settings.ext_mode')"
           class="protocol-select"
-          @change="(v: number) => handleModeChange(v)"
+          @change="(v: string | number) => handleModeChange(Number(v))"
         />
       </div>
     </BaseCard>

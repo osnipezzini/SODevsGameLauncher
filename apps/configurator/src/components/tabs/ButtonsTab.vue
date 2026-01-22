@@ -11,7 +11,7 @@
           :model-value="mode" 
           :options="translatedModeOptions" 
           :disabled="!isConnected"
-          @change="(v: number) => updateButtonMode(index, v)"
+          @change="(v: string | number) => updateButtonMode(index, Number(v))"
         />
       </div>
     </div>

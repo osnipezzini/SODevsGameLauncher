@@ -32,3 +32,4 @@ dist/
 # Temporary / Agent
 .agent/
 tmp/
+libs/shared-frontend/node_modules

@@ -3,7 +3,7 @@ import { type I18n } from 'vue-i18n';
 // Helper to get translations outside Vue components
 // This uses the global i18n instance that's created in main.ts
 
-type I18nInstance = I18n<Record<string, unknown>, Record<string, unknown>, Record<string, unknown>, Record<string, unknown>, false>;
+type I18nInstance = I18n<any, any, any, any, false>;
 
 let i18nInstance: I18nInstance | null = null;
 
@@ -18,5 +18,5 @@ export function t(key: string): string {
     }
 
     // global.t is the translation function
-    return (i18nInstance.global as { t: (k: string) => string }).t(key);
+    return ((i18nInstance as any).global as { t: (k: string) => string }).t(key);
 }

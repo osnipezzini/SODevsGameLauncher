@@ -11,7 +11,7 @@
           :model-value="mode" 
           :options="translatedModeOptions" 
           :disabled="!isConnected"
-          @change="(v: number) => updatePinMode(index, v)"
+          @change="(v: string | number) => updatePinMode(index, Number(v))"
         />
       </div>
     </div>
