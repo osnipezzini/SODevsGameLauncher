@@ -7,8 +7,8 @@ export 'app_colors.dart';
 class AppTheme {
   static ThemeData create({required Color accentColor, String? fontFamily}) {
     final colors = AppColors.fromAccent(accentColor);
-    final baseFont = (fontFamily == null || fontFamily == 'system-ui')
-        ? GoogleFonts.outfit()
+    final baseFont = (fontFamily == 'system-ui')
+        ? const TextStyle()
         : (fontFamily == 'JetBrains Mono')
         ? GoogleFonts.jetBrainsMono()
         : GoogleFonts.outfit();

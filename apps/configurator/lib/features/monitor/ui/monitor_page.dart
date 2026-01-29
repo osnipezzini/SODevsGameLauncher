@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/foundation.dart';
 import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:shared_frontend/shared_frontend.dart';
@@ -190,7 +191,8 @@ class _MonitorPageState extends State<MonitorPage> {
                   final url = Uri.parse(
                     '${Uri.base.toString().split('#')[0]}#/monitor-popout',
                   );
-                  if (await canLaunchUrl(url)) {
+                  // On Desktop, force Dialog to avoid opening file explorer
+                  if (kIsWeb && await canLaunchUrl(url)) {
                     await launchUrl(url, webOnlyWindowName: 'FFBeast Monitor');
                   } else {
                     if (context.mounted) {

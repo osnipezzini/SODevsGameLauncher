@@ -84,7 +84,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get tabsTools => 'Tools';
 
   @override
-  String get tabsLogs => 'System Logs';
+  String get tabsLogs => 'Logs';
 
   @override
   String get tabsSettings => 'Settings';
@@ -246,6 +246,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get modeSpi3xSN74HC165 => 'SPI 3x SN74HC165';
 
   @override
+  String get modeSpiTmStyle => 'SPI TM Style';
+
+  @override
   String get modeSpiVPC => 'Virpil / VPC Grip SPI';
 
   @override
@@ -263,6 +266,13 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get protocolDescNone =>
       'Stand-alone mode. All inputs come directly from the main pins.';
+
+  @override
+  String get protocolCompatNone => 'Compatible with standard direct inputs.';
+
+  @override
+  String get protocolTipsNone =>
+      'Use high quality shielded cables for better performance.';
 
   @override
   String get protocolDescVpc =>
@@ -326,6 +336,24 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get pinModeReboot => 'Reboot Input';
+
+  @override
+  String get spiMode0 => 'Mode 0';
+
+  @override
+  String get spiMode1 => 'Mode 1';
+
+  @override
+  String get spiMode2 => 'Mode 2';
+
+  @override
+  String get spiMode3 => 'Mode 3';
+
+  @override
+  String get spiLatchUp => 'Latch UP';
+
+  @override
+  String get spiLatchDown => 'Latch DOWN';
 
   @override
   String get toolsFfbDiagnostics => 'FFB Diagnostics';
@@ -588,6 +616,49 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get helpAxisInvert => 'Invert the axis direction.';
+
+  @override
+  String get helpEffectMotionRange => 'Range of motion for the effects loop.';
+
+  @override
+  String get helpEffectTotalStrength => 'Master gain for all effects.';
+
+  @override
+  String get helpEffectSoftStopStrength =>
+      'Force applied when reaching the soft stop limit.';
+
+  @override
+  String get helpEffectSoftStopRange =>
+      'Degrees before the limit where the soft stop begins.';
+
+  @override
+  String get helpEffectSoftStopDampening =>
+      'Dampening applied during soft stop.';
+
+  @override
+  String get helpEffectIntegratedSpring => 'Constant centering spring force.';
+
+  @override
+  String get helpEffectStaticDampening =>
+      'Resistance to movement based on speed.';
+
+  @override
+  String get helpEffectDynamicDampening =>
+      'Resistance that scales with other effects.';
+
+  @override
+  String get helpEffectDxConstant =>
+      'Strength of DirectX Constant Force effects.';
+
+  @override
+  String get helpEffectDxPeriodic => 'Strength of DirectX Periodic effects.';
+
+  @override
+  String get helpEffectDxSpring => 'Strength of DirectX Spring effects.';
+
+  @override
+  String get helpEffectInvertForce =>
+      'Invert the direction of game-generated forces.';
 
   @override
   String get helpToolsFfb =>

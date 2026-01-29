@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 
+import 'package:logging/logging.dart';
+
 class SettingsState extends ChangeNotifier {
   Locale _locale = const Locale('en');
   String _accentColor = '#00D4FF';
@@ -8,6 +10,9 @@ class SettingsState extends ChangeNotifier {
   double _fontSize = 14.0;
   String _toastPosition = 'top-right';
   double _toastMargin = 24.0;
+
+  Level _minLogLevel = Level.INFO;
+  bool _debugMode = false;
 
   String _appVersion = "v1.0.0";
   String _buildNumber = "1";
@@ -39,6 +44,8 @@ class SettingsState extends ChangeNotifier {
   double get fontSize => _fontSize;
   String get toastPosition => _toastPosition;
   double get toastMargin => _toastMargin;
+  Level get minLogLevel => _minLogLevel;
+  bool get debugMode => _debugMode;
 
   void setLocale(String languageCode) {
     _locale = Locale(languageCode);
@@ -67,6 +74,17 @@ class SettingsState extends ChangeNotifier {
 
   void setToastMargin(double margin) {
     _toastMargin = margin;
+    notifyListeners();
+  }
+
+  void setMinLogLevel(Level level) {
+    _minLogLevel = level;
+    Logger.root.level = level;
+    notifyListeners();
+  }
+
+  void setDebugMode(bool enabled) {
+    _debugMode = enabled;
     notifyListeners();
   }
 }

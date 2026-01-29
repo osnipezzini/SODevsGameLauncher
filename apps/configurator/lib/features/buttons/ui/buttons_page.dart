@@ -44,12 +44,18 @@ class ButtonsPage extends StatelessWidget {
                   ? buttonModes[index]
                   : 0;
 
+              final isPressed = ((hwState.status.buttons >> index) & 1) == 1;
+
               return Container(
                 padding: const EdgeInsets.all(12),
                 decoration: BoxDecoration(
-                  color: colors.bgCard,
+                  color: isPressed
+                      ? colors.accent.withValues(alpha: 0.2)
+                      : colors.bgCard,
                   borderRadius: BorderRadius.circular(12),
-                  border: Border.all(color: colors.border),
+                  border: Border.all(
+                    color: isPressed ? colors.accent : colors.border,
+                  ),
                 ),
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,

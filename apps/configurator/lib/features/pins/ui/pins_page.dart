@@ -4,6 +4,7 @@ import 'package:shared_frontend/shared_frontend.dart';
 import 'package:configurator/l10n/app_localizations.dart';
 import 'package:configurator/shared/state/hardware_state.dart';
 import 'package:configurator/core/models/hardware/hardware_setting_id.dart';
+import 'widgets/pin_config_card.dart';
 
 class PinsPage extends StatelessWidget {
   const PinsPage({super.key});
@@ -11,7 +12,6 @@ class PinsPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
-    final colors = context.colors;
 
     return Scaffold(
       backgroundColor: Colors.transparent,
@@ -37,55 +37,46 @@ class PinsPage extends StatelessWidget {
             SelectOption(label: l10n.pinModeReboot, value: 10),
           ];
 
-          return SingleChildScrollView(
-            padding: const EdgeInsets.all(24),
-            child: ConfigSection(
-              title: l10n.tabsPins,
-              children: [
-                Wrap(
-                  spacing: 16,
-                  runSpacing: 16,
-                  children: List.generate(10, (index) {
-                    final currentMode = (index < pinModes.length)
-                        ? pinModes[index]
-                        : 0;
+          return LayoutBuilder(
+            builder: (context, constraints) {
+              final double cardWidth = (constraints.maxWidth > 800)
+                  ? (constraints.maxWidth - 48 - 24) /
+                        2 // 2 columns
+                  : constraints.maxWidth - 48; // 1 column
 
-                    return Container(
-                      width: 400,
-                      padding: const EdgeInsets.all(12),
-                      decoration: BoxDecoration(
-                        color: Colors.black.withValues(alpha: 0.2),
-                        borderRadius: BorderRadius.circular(8),
-                        border: Border.all(
-                          color: colors.border.withValues(alpha: 0.5),
-                        ),
-                      ),
-                      child: Row(
-                        children: [
-                          ThemedBadge(
-                            label: "PIN $index",
-                            color: colors.accent.withValues(alpha: 0.1),
+              return SingleChildScrollView(
+                padding: const EdgeInsets.all(24),
+                child: ConfigSection(
+                  title: l10n.tabsPins,
+                  children: [
+                    Wrap(
+                      spacing: 24,
+                      runSpacing: 16,
+                      children: List.generate(10, (index) {
+                        final currentMode = (index < pinModes.length)
+                            ? pinModes[index]
+                            : 0;
+
+                        return SizedBox(
+                          width: cardWidth,
+                          child: PinConfigCard(
+                            index: index,
+                            currentMode: currentMode,
+                            options: modeOptions,
+                            onChanged: (val) {
+                              hwState.updateHardwareSetting(
+                                HardwareSettingId.pinMode.value,
+                                (index << 16) | val,
+                              );
+                            },
                           ),
-                          const SizedBox(width: 16),
-                          Expanded(
-                            child: ThemedSelect<int>(
-                              value: currentMode,
-                              options: modeOptions,
-                              onChanged: (val) {
-                                hwState.updateHardwareSetting(
-                                  HardwareSettingId.pinMode.value,
-                                  (index << 16) | val,
-                                );
-                              },
-                            ),
-                          ),
-                        ],
-                      ),
-                    );
-                  }),
+                        );
+                      }),
+                    ),
+                  ],
                 ),
-              ],
-            ),
+              );
+            },
           );
         },
       ),

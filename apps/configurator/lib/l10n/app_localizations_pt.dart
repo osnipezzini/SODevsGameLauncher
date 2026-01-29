@@ -246,6 +246,9 @@ class AppLocalizationsPt extends AppLocalizations {
   String get modeSpi3xSN74HC165 => 'SPI 3x SN74HC165';
 
   @override
+  String get modeSpiTmStyle => 'SPI Estilo TM';
+
+  @override
   String get modeSpiVPC => 'Virpil / VPC Grip SPI';
 
   @override
@@ -263,6 +266,13 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get protocolDescNone =>
       'Modo autônomo. Todas as entradas vêm diretamente dos pinos principais.';
+
+  @override
+  String get protocolCompatNone => 'Compatível com entradas diretas padrão.';
+
+  @override
+  String get protocolTipsNone =>
+      'Use cabos blindados de alta qualidade para melhor desempenho.';
 
   @override
   String get protocolDescVpc =>
@@ -326,6 +336,24 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get pinModeReboot => 'Entrada de Reinicialização';
+
+  @override
+  String get spiMode0 => 'Modo 0';
+
+  @override
+  String get spiMode1 => 'Modo 1';
+
+  @override
+  String get spiMode2 => 'Modo 2';
+
+  @override
+  String get spiMode3 => 'Modo 3';
+
+  @override
+  String get spiLatchUp => 'Latch UP';
+
+  @override
+  String get spiLatchDown => 'Latch DOWN';
 
   @override
   String get toolsFfbDiagnostics => 'Diagnósticos de FFB';
@@ -421,7 +449,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get settingsAdvanced => 'Configurações Avançadas';
 
   @override
-  String get settingsMinLogLevel => 'Nível Mínimo de Log';
+  String get settingsMinLogLevel => 'Nivel Mínimo de Log';
 
   @override
   String get settingsMinLogLevelDesc => 'Controla quantos logs são capturados.';
@@ -592,6 +620,51 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get helpAxisInvert => 'Inverte a direção do eixo.';
+
+  @override
+  String get helpEffectMotionRange =>
+      'Faixa de movimento para o loop de efeitos.';
+
+  @override
+  String get helpEffectTotalStrength => 'Ganho mestre para todos os efeitos.';
+
+  @override
+  String get helpEffectSoftStopStrength =>
+      'Força aplicada ao atingir o limite do soft stop.';
+
+  @override
+  String get helpEffectSoftStopRange =>
+      'Graus antes do limite onde o soft stop começa.';
+
+  @override
+  String get helpEffectSoftStopDampening =>
+      'Amortecimento aplicado durante o soft stop.';
+
+  @override
+  String get helpEffectIntegratedSpring =>
+      'Força de mola de centralização constante.';
+
+  @override
+  String get helpEffectStaticDampening =>
+      'Resistência ao movimento baseada na velocidade.';
+
+  @override
+  String get helpEffectDynamicDampening =>
+      'Resistência que escala com outros efeitos.';
+
+  @override
+  String get helpEffectDxConstant =>
+      'Força dos efeitos de Força Constante do DirectX.';
+
+  @override
+  String get helpEffectDxPeriodic => 'Força dos efeitos Periódicos do DirectX.';
+
+  @override
+  String get helpEffectDxSpring => 'Força dos efeitos de Mola do DirectX.';
+
+  @override
+  String get helpEffectInvertForce =>
+      'Inverter a direção das forças geradas pelo jogo.';
 
   @override
   String get helpToolsFfb =>

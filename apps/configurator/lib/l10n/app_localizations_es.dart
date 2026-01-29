@@ -246,6 +246,9 @@ class AppLocalizationsEs extends AppLocalizations {
   String get modeSpi3xSN74HC165 => 'SPI 3x SN74HC165';
 
   @override
+  String get modeSpiTmStyle => 'SPI Estilo TM';
+
+  @override
   String get modeSpiVPC => 'Virpil / VPC Grip SPI';
 
   @override
@@ -263,6 +266,13 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get protocolDescNone =>
       'Modo independiente. Todas las entradas provienen directamente de los pines principales.';
+
+  @override
+  String get protocolCompatNone => 'Compatible con entradas directas estándar.';
+
+  @override
+  String get protocolTipsNone =>
+      'Usa cables blindados de alta calidad para mejor rendimiento.';
 
   @override
   String get protocolDescVpc =>
@@ -326,6 +336,24 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get pinModeReboot => 'Entrada de Reinicio';
+
+  @override
+  String get spiMode0 => 'Modo 0';
+
+  @override
+  String get spiMode1 => 'Modo 1';
+
+  @override
+  String get spiMode2 => 'Modo 2';
+
+  @override
+  String get spiMode3 => 'Modo 3';
+
+  @override
+  String get spiLatchUp => 'Latch UP';
+
+  @override
+  String get spiLatchDown => 'Latch DOWN';
 
   @override
   String get toolsFfbDiagnostics => 'Diagnóstico de FFB';
@@ -595,6 +623,54 @@ class AppLocalizationsEs extends AppLocalizations {
   String get helpAxisInvert => 'Invierte la dirección del eje.';
 
   @override
+  String get helpEffectMotionRange =>
+      'Rango de movimiento para el bucle de efectos.';
+
+  @override
+  String get helpEffectTotalStrength =>
+      'Ganancia maestra para todos los efectos.';
+
+  @override
+  String get helpEffectSoftStopStrength =>
+      'Fuerza aplicada al alcanzar el límite de soft stop.';
+
+  @override
+  String get helpEffectSoftStopRange =>
+      'Grados antes del límite donde comienza el soft stop.';
+
+  @override
+  String get helpEffectSoftStopDampening =>
+      'Amortiguación aplicada durante el soft stop.';
+
+  @override
+  String get helpEffectIntegratedSpring =>
+      'Fuerza de muelle de centrado constante.';
+
+  @override
+  String get helpEffectStaticDampening =>
+      'Resistencia al movimiento basada en la velocidad.';
+
+  @override
+  String get helpEffectDynamicDampening =>
+      'Resistencia que escala con otros efectos.';
+
+  @override
+  String get helpEffectDxConstant =>
+      'Fuerza de los efectos de Fuerza Constante de DirectX.';
+
+  @override
+  String get helpEffectDxPeriodic =>
+      'Fuerza de los efectos Periódicos de DirectX.';
+
+  @override
+  String get helpEffectDxSpring =>
+      'Fuerza de los efectos de Muelle de DirectX.';
+
+  @override
+  String get helpEffectInvertForce =>
+      'Invertir la dirección de las fuerzas generadas por el juego.';
+
+  @override
   String get helpToolsFfb =>
       'Pruebe efectos de FFB individuales. Los controles deslizantes vuelven a 0 al soltar.';
 
@@ -604,5 +680,5 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get helpToolsMapping =>
-      'Servicio en segundo plano para mapear entradas de hardware a teclado/botones virtuales.';
+      'Servicio en segundo plano para mapear entradas de hardware a teclado/botões virtuales.';
 }

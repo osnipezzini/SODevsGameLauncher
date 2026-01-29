@@ -100,1141 +100,1267 @@ abstract class AppLocalizations {
     Locale('pt'),
   ];
 
-  /// No description provided for @monitorTorqueTitle.
+  /// Title for the torque monitoring section
   ///
   /// In en, this message translates to:
   /// **'Torque Monitor'**
   String get monitorTorqueTitle;
 
-  /// No description provided for @monitorOrientationVertical.
+  /// Label for vertical orientation option
   ///
   /// In en, this message translates to:
   /// **'Vertical'**
   String get monitorOrientationVertical;
 
-  /// No description provided for @monitorOrientationHorizontal.
+  /// Label for horizontal orientation option
   ///
   /// In en, this message translates to:
   /// **'Horizontal'**
   String get monitorOrientationHorizontal;
 
-  /// No description provided for @monitorExpand.
+  /// Tooltip for expanding the monitor
   ///
   /// In en, this message translates to:
   /// **'Expand'**
   String get monitorExpand;
 
-  /// No description provided for @monitorCollapse.
+  /// Tooltip for collapsing the monitor
   ///
   /// In en, this message translates to:
   /// **'Collapse'**
   String get monitorCollapse;
 
-  /// No description provided for @monitorPopout.
+  /// Tooltip for popping out the monitor window
   ///
   /// In en, this message translates to:
   /// **'Popout'**
   String get monitorPopout;
 
-  /// No description provided for @monitorTorqueHorizontal.
+  /// Label for horizontal torque graph
   ///
   /// In en, this message translates to:
   /// **'Torque (Horizontal)'**
   String get monitorTorqueHorizontal;
 
-  /// No description provided for @monitorTorqueVertical.
+  /// Label for vertical torque graph
   ///
   /// In en, this message translates to:
   /// **'Torque (Vertical)'**
   String get monitorTorqueVertical;
 
-  /// No description provided for @labelsFfbActive.
+  /// Label for FFB enable switch
   ///
   /// In en, this message translates to:
   /// **'Enable Force Feedback'**
   String get labelsFfbActive;
 
-  /// No description provided for @statusConnected.
+  /// Status text when device is connected
   ///
   /// In en, this message translates to:
   /// **'CONNECTED'**
   String get statusConnected;
 
-  /// No description provided for @statusDisconnected.
+  /// Status text when device is disconnected
   ///
   /// In en, this message translates to:
   /// **'DISCONNECTED'**
   String get statusDisconnected;
 
-  /// No description provided for @statusLabel.
+  /// Label for connection status
   ///
   /// In en, this message translates to:
   /// **'Status'**
   String get statusLabel;
 
-  /// No description provided for @realtimeData.
+  /// Section header for realtime data
   ///
   /// In en, this message translates to:
   /// **'REALTIME DATA'**
   String get realtimeData;
 
-  /// No description provided for @monitorTodo.
+  /// Placeholder text for unimplemented features
   ///
   /// In en, this message translates to:
   /// **'Todo: Analog Monitor & Buttons'**
   String get monitorTodo;
 
-  /// No description provided for @monitorAnalog.
+  /// Title for analog inputs monitor
   ///
   /// In en, this message translates to:
   /// **'Analog Inputs'**
   String get monitorAnalog;
 
-  /// No description provided for @monitorButtons.
+  /// Title for buttons monitor
   ///
   /// In en, this message translates to:
   /// **'Buttons'**
   String get monitorButtons;
 
-  /// No description provided for @tabsMonitor.
+  /// Name of the Monitor tab
   ///
   /// In en, this message translates to:
   /// **'Monitor'**
   String get tabsMonitor;
 
-  /// No description provided for @tabsEffects.
+  /// Name of the Effects tab
   ///
   /// In en, this message translates to:
   /// **'Effects'**
   String get tabsEffects;
 
-  /// No description provided for @tabsHardware.
+  /// Name of the Hardware tab
   ///
   /// In en, this message translates to:
   /// **'Hardware'**
   String get tabsHardware;
 
-  /// No description provided for @tabsProtocol.
+  /// Name of the Protocol tab
   ///
   /// In en, this message translates to:
   /// **'Protocol'**
   String get tabsProtocol;
 
-  /// No description provided for @tabsPins.
+  /// Name of the Pins tab
   ///
   /// In en, this message translates to:
   /// **'Pins'**
   String get tabsPins;
 
-  /// No description provided for @tabsButtons.
+  /// Name of the Buttons tab
   ///
   /// In en, this message translates to:
   /// **'Buttons'**
   String get tabsButtons;
 
-  /// No description provided for @tabsInputs.
+  /// Name of the Inputs tab
   ///
   /// In en, this message translates to:
   /// **'Inputs'**
   String get tabsInputs;
 
-  /// No description provided for @tabsLicense.
+  /// Name of the License tab
   ///
   /// In en, this message translates to:
   /// **'License'**
   String get tabsLicense;
 
-  /// No description provided for @tabsTools.
+  /// Name of the Tools tab
   ///
   /// In en, this message translates to:
   /// **'Tools'**
   String get tabsTools;
 
-  /// No description provided for @tabsLogs.
+  /// Name of the Logs tab
   ///
   /// In en, this message translates to:
-  /// **'System Logs'**
+  /// **'Logs'**
   String get tabsLogs;
 
-  /// No description provided for @tabsSettings.
+  /// Name of the Settings tab
   ///
   /// In en, this message translates to:
   /// **'Settings'**
   String get tabsSettings;
 
-  /// No description provided for @groupGeneral.
+  /// Title for general settings group
   ///
   /// In en, this message translates to:
   /// **'General'**
   String get groupGeneral;
 
-  /// No description provided for @groupSoftStop.
+  /// Title for soft stop settings group
   ///
   /// In en, this message translates to:
   /// **'Soft Stop'**
   String get groupSoftStop;
 
-  /// No description provided for @groupDampening.
+  /// Title for dampening settings group
   ///
   /// In en, this message translates to:
   /// **'Dampening'**
   String get groupDampening;
 
-  /// No description provided for @groupDirectX.
+  /// Title for DirectX settings group
   ///
   /// In en, this message translates to:
   /// **'DirectX'**
   String get groupDirectX;
 
-  /// No description provided for @groupPower.
+  /// Title for power settings group
   ///
   /// In en, this message translates to:
   /// **'Power'**
   String get groupPower;
 
-  /// No description provided for @groupAdvanced.
+  /// Title for advanced settings group
   ///
   /// In en, this message translates to:
   /// **'Advanced'**
   String get groupAdvanced;
 
-  /// No description provided for @effectMotionRange.
+  /// Label for motion range slider
   ///
   /// In en, this message translates to:
   /// **'Motion Range'**
   String get effectMotionRange;
 
-  /// No description provided for @effectTotalStrength.
+  /// Label for total strength slider
   ///
   /// In en, this message translates to:
   /// **'Total Strength'**
   String get effectTotalStrength;
 
-  /// No description provided for @effectSoftStopStrength.
+  /// Label for soft stop strength slider
   ///
   /// In en, this message translates to:
   /// **'Soft Stop Strength'**
   String get effectSoftStopStrength;
 
-  /// No description provided for @effectSoftStopRange.
+  /// Label for soft stop range slider
   ///
   /// In en, this message translates to:
   /// **'Soft Stop Range'**
   String get effectSoftStopRange;
 
-  /// No description provided for @effectSoftStopDampening.
+  /// Label for soft stop dampening slider
   ///
   /// In en, this message translates to:
   /// **'Soft Stop Dampening'**
   String get effectSoftStopDampening;
 
-  /// No description provided for @effectIntegratedSpring.
+  /// Label for integrated spring slider
   ///
   /// In en, this message translates to:
   /// **'Integrated Spring'**
   String get effectIntegratedSpring;
 
-  /// No description provided for @effectStaticDampening.
+  /// Label for static dampening slider
   ///
   /// In en, this message translates to:
   /// **'Static Dampening'**
   String get effectStaticDampening;
 
-  /// No description provided for @effectDynamicDampening.
+  /// Label for dynamic dampening slider
   ///
   /// In en, this message translates to:
   /// **'Dynamic Dampening'**
   String get effectDynamicDampening;
 
-  /// No description provided for @effectDxConstant.
+  /// Label for DirectX constant force slider
   ///
   /// In en, this message translates to:
   /// **'DirectX Constant'**
   String get effectDxConstant;
 
-  /// No description provided for @effectDxPeriodic.
+  /// Label for DirectX periodic force slider
   ///
   /// In en, this message translates to:
   /// **'DirectX Periodic'**
   String get effectDxPeriodic;
 
-  /// No description provided for @effectDxSpring.
+  /// Label for DirectX spring force slider
   ///
   /// In en, this message translates to:
   /// **'DirectX Spring'**
   String get effectDxSpring;
 
-  /// No description provided for @effectInvertForce.
+  /// Label for invert force switch
   ///
   /// In en, this message translates to:
   /// **'Invert Game Force'**
   String get effectInvertForce;
 
-  /// No description provided for @hwPolePairs.
+  /// Label for pole pairs slider
   ///
   /// In en, this message translates to:
   /// **'Pole Pairs'**
   String get hwPolePairs;
 
-  /// No description provided for @hwEncoderDir.
+  /// Label for invert encoder direction switch
   ///
   /// In en, this message translates to:
   /// **'Invert Encoder Direction'**
   String get hwEncoderDir;
 
-  /// No description provided for @hwForceDir.
+  /// Label for invert force direction switch
   ///
   /// In en, this message translates to:
   /// **'Invert Force Direction'**
   String get hwForceDir;
 
-  /// No description provided for @hwDebugTorque.
+  /// Label for debug torque switch
   ///
   /// In en, this message translates to:
   /// **'Enable Debug Torque'**
   String get hwDebugTorque;
 
-  /// No description provided for @hwCalibrationSpeed.
+  /// Label for calibration speed slider
   ///
   /// In en, this message translates to:
   /// **'Calibration Speed'**
   String get hwCalibrationSpeed;
 
-  /// No description provided for @hwCalibrationMagnitude.
+  /// Label for calibration magnitude slider
   ///
   /// In en, this message translates to:
   /// **'Calibration Magnitude'**
   String get hwCalibrationMagnitude;
 
-  /// No description provided for @hwPGain.
+  /// Label for P gain slider
   ///
   /// In en, this message translates to:
   /// **'Proportional Gain (P)'**
   String get hwPGain;
 
-  /// No description provided for @hwIGain.
+  /// Label for I gain slider
   ///
   /// In en, this message translates to:
   /// **'Integral Gain (I)'**
   String get hwIGain;
 
-  /// No description provided for @hwPositionSmoothing.
+  /// Label for position smoothing slider
   ///
   /// In en, this message translates to:
   /// **'Position Smoothing'**
   String get hwPositionSmoothing;
 
-  /// No description provided for @hwSpeedBuffer.
+  /// Label for speed buffer size slider
   ///
   /// In en, this message translates to:
   /// **'Speed Buffer Size'**
   String get hwSpeedBuffer;
 
-  /// No description provided for @groupPID.
+  /// Title for PID controller group
   ///
   /// In en, this message translates to:
   /// **'PID Controller'**
   String get groupPID;
 
-  /// No description provided for @groupPIDDesc.
+  /// Description for PID controller group
   ///
   /// In en, this message translates to:
   /// **'Advanced motor control loop tuning.'**
   String get groupPIDDesc;
 
-  /// No description provided for @groupMotor.
+  /// Title for motor and power group
   ///
   /// In en, this message translates to:
   /// **'Motor & Power'**
   String get groupMotor;
 
-  /// No description provided for @hwAdvanced.
+  /// Title for precision and filtering group
   ///
   /// In en, this message translates to:
   /// **'Precision & Filtering'**
   String get hwAdvanced;
 
-  /// No description provided for @hwPowerLimit.
+  /// Label for power limit slider
   ///
   /// In en, this message translates to:
   /// **'Power Limit'**
   String get hwPowerLimit;
 
-  /// No description provided for @hwBrakingLimit.
+  /// Label for braking limit slider
   ///
   /// In en, this message translates to:
   /// **'Braking Limit'**
   String get hwBrakingLimit;
 
-  /// No description provided for @hwAmplifierGain.
+  /// Label for amplifier gain slider
   ///
   /// In en, this message translates to:
   /// **'Amplifier Gain'**
   String get hwAmplifierGain;
 
-  /// No description provided for @hwEncoderCpr.
+  /// Label for encoder CPR slider
   ///
   /// In en, this message translates to:
   /// **'Encoder CPR'**
   String get hwEncoderCpr;
 
-  /// No description provided for @hwMechConfig.
+  /// Title for mechanical setup group
   ///
   /// In en, this message translates to:
   /// **'Mechanical Setup'**
   String get hwMechConfig;
 
-  /// No description provided for @hwCalibration.
+  /// Title for calibration group
   ///
   /// In en, this message translates to:
   /// **'Calibration'**
   String get hwCalibration;
 
-  /// No description provided for @save.
+  /// Button label for save
   ///
   /// In en, this message translates to:
   /// **'SAVE'**
   String get save;
 
-  /// No description provided for @reboot.
+  /// Button label for reboot
   ///
   /// In en, this message translates to:
   /// **'REBOOT'**
   String get reboot;
 
-  /// No description provided for @resetCenter.
+  /// Button label for reset center
   ///
   /// In en, this message translates to:
   /// **'RESET CENTER'**
   String get resetCenter;
 
-  /// No description provided for @groupExtension.
+  /// Title for extension mode group
   ///
   /// In en, this message translates to:
   /// **'Extension Mode'**
   String get groupExtension;
 
-  /// No description provided for @groupSPI.
+  /// Title for SPI configuration group
   ///
   /// In en, this message translates to:
   /// **'SPI Configuration'**
   String get groupSPI;
 
-  /// No description provided for @settingsExtMode.
+  /// Label for extension mode selector
   ///
   /// In en, this message translates to:
   /// **'Secondary Peripheral'**
   String get settingsExtMode;
 
-  /// No description provided for @settingsSpiMode.
+  /// Label for SPI mode selector
   ///
   /// In en, this message translates to:
   /// **'SPI Mode'**
   String get settingsSpiMode;
 
-  /// No description provided for @settingsSpiLatch.
+  /// Label for SPI latch mode selector
   ///
   /// In en, this message translates to:
   /// **'CS/Latch Mode'**
   String get settingsSpiLatch;
 
-  /// No description provided for @settingsSpiLatchDelay.
+  /// Label for latch delay slider
   ///
   /// In en, this message translates to:
   /// **'Latch Delay'**
   String get settingsSpiLatchDelay;
 
-  /// No description provided for @settingsSpiPulse.
+  /// Label for clock pulse length slider
   ///
   /// In en, this message translates to:
   /// **'Clock Pulse Length'**
   String get settingsSpiPulse;
 
-  /// No description provided for @modeNone.
+  /// Option for standalone mode
   ///
   /// In en, this message translates to:
   /// **'Standalone (Direct)'**
   String get modeNone;
 
-  /// No description provided for @modeSpiCustom.
+  /// Option for SPI custom mode
   ///
   /// In en, this message translates to:
   /// **'SPI Custom / General'**
   String get modeSpiCustom;
 
-  /// No description provided for @modeSpi3xCD4021.
+  /// Option for SPI CD4021 mode
   ///
   /// In en, this message translates to:
   /// **'SPI 3x CD4021 (TM Style)'**
   String get modeSpi3xCD4021;
 
-  /// No description provided for @modeSpi3xSN74HC165.
+  /// Option for SPI SN74HC165 mode
   ///
   /// In en, this message translates to:
   /// **'SPI 3x SN74HC165'**
   String get modeSpi3xSN74HC165;
 
-  /// No description provided for @modeSpiVPC.
+  /// Option for SPI TM Style mode
+  ///
+  /// In en, this message translates to:
+  /// **'SPI TM Style'**
+  String get modeSpiTmStyle;
+
+  /// Option for SPI VPC mode
   ///
   /// In en, this message translates to:
   /// **'Virpil / VPC Grip SPI'**
   String get modeSpiVPC;
 
-  /// No description provided for @protocolDescTitle.
+  /// Title for protocol description
   ///
   /// In en, this message translates to:
   /// **'Description'**
   String get protocolDescTitle;
 
-  /// No description provided for @protocolCompatTitle.
+  /// Title for protocol compatibility
   ///
   /// In en, this message translates to:
   /// **'Compatibility'**
   String get protocolCompatTitle;
 
-  /// No description provided for @protocolConfigTitle.
+  /// Title for protocol configuration
   ///
   /// In en, this message translates to:
   /// **'Configuration'**
   String get protocolConfigTitle;
 
-  /// No description provided for @protocolTipsTitle.
+  /// Title for protocol tips
   ///
   /// In en, this message translates to:
   /// **'Tips'**
   String get protocolTipsTitle;
 
-  /// No description provided for @protocolDescNone.
+  /// Description for standalone mode
   ///
   /// In en, this message translates to:
   /// **'Stand-alone mode. All inputs come directly from the main pins.'**
   String get protocolDescNone;
 
-  /// No description provided for @protocolDescVpc.
+  /// Compatibility info for standalone mode
+  ///
+  /// In en, this message translates to:
+  /// **'Compatible with standard direct inputs.'**
+  String get protocolCompatNone;
+
+  /// Tips for standalone mode
+  ///
+  /// In en, this message translates to:
+  /// **'Use high quality shielded cables for better performance.'**
+  String get protocolTipsNone;
+
+  /// Description for VPC mode
   ///
   /// In en, this message translates to:
   /// **'Emulates a Virpil Alpha/WarBRD grip. Connects via SPI to an external MCU.'**
   String get protocolDescVpc;
 
-  /// No description provided for @protocolTipsVpc.
+  /// Tips for VPC mode
   ///
   /// In en, this message translates to:
   /// **'Make sure to connect MISO, CLK and CS pins correctly.'**
   String get protocolTipsVpc;
 
-  /// No description provided for @protocolCompatVpc.
+  /// Compatibility info for VPC mode
   ///
   /// In en, this message translates to:
   /// **'Compatible with VPC/Virpil protocol. Supports up to 128 buttons and 8 axes.'**
   String get protocolCompatVpc;
 
-  /// No description provided for @btnLabel.
+  /// Label prefix for buttons
   ///
   /// In en, this message translates to:
   /// **'Button'**
   String get btnLabel;
 
-  /// No description provided for @btnModeNone.
+  /// Button mode none
   ///
   /// In en, this message translates to:
   /// **'None'**
   String get btnModeNone;
 
-  /// No description provided for @btnModeNormal.
+  /// Button mode normal
   ///
   /// In en, this message translates to:
   /// **'Normal'**
   String get btnModeNormal;
 
-  /// No description provided for @btnModeInverted.
+  /// Button mode inverted
   ///
   /// In en, this message translates to:
   /// **'Inverted'**
   String get btnModeInverted;
 
-  /// No description provided for @btnModePulse.
+  /// Button mode pulse
   ///
   /// In en, this message translates to:
   /// **'Pulse'**
   String get btnModePulse;
 
-  /// No description provided for @pinLabel.
+  /// Label prefix for pins
   ///
   /// In en, this message translates to:
   /// **'Pin'**
   String get pinLabel;
 
-  /// No description provided for @pinModeNone.
+  /// Pin mode none
   ///
   /// In en, this message translates to:
   /// **'None'**
   String get pinModeNone;
 
-  /// No description provided for @pinModeGPIO.
+  /// Pin mode GPIO
   ///
   /// In en, this message translates to:
   /// **'Digital Input (GPIO)'**
   String get pinModeGPIO;
 
-  /// No description provided for @pinModeAnalog.
+  /// Pin mode ADC
   ///
   /// In en, this message translates to:
   /// **'Analog Input (ADC)'**
   String get pinModeAnalog;
 
-  /// No description provided for @pinModeSpiCs.
+  /// Pin mode SPI CS
   ///
   /// In en, this message translates to:
   /// **'SPI Chip Select (CS)'**
   String get pinModeSpiCs;
 
-  /// No description provided for @pinModeSpiSck.
+  /// Pin mode SPI SCK
   ///
   /// In en, this message translates to:
   /// **'SPI Clock (SCK)'**
   String get pinModeSpiSck;
 
-  /// No description provided for @pinModeSpiMiso.
+  /// Pin mode SPI MISO
   ///
   /// In en, this message translates to:
   /// **'SPI MISO'**
   String get pinModeSpiMiso;
 
-  /// No description provided for @pinModeEnableEffects.
+  /// Pin mode enable effects
   ///
   /// In en, this message translates to:
   /// **'Enable Effects Input'**
   String get pinModeEnableEffects;
 
-  /// No description provided for @pinModeCenterReset.
+  /// Pin mode reset center
   ///
   /// In en, this message translates to:
   /// **'Reset Center Input'**
   String get pinModeCenterReset;
 
-  /// No description provided for @pinModeBrakingPwm.
+  /// Pin mode braking PWM
   ///
   /// In en, this message translates to:
   /// **'Braking PWM Output'**
   String get pinModeBrakingPwm;
 
-  /// No description provided for @pinModeEffectLed.
+  /// Pin mode effect LED
   ///
   /// In en, this message translates to:
   /// **'Effect LED Support'**
   String get pinModeEffectLed;
 
-  /// No description provided for @pinModeReboot.
+  /// Pin mode reboot
   ///
   /// In en, this message translates to:
   /// **'Reboot Input'**
   String get pinModeReboot;
 
-  /// No description provided for @toolsFfbDiagnostics.
+  /// SPI mode 0 option
+  ///
+  /// In en, this message translates to:
+  /// **'Mode 0'**
+  String get spiMode0;
+
+  /// SPI mode 1 option
+  ///
+  /// In en, this message translates to:
+  /// **'Mode 1'**
+  String get spiMode1;
+
+  /// SPI mode 2 option
+  ///
+  /// In en, this message translates to:
+  /// **'Mode 2'**
+  String get spiMode2;
+
+  /// SPI mode 3 option
+  ///
+  /// In en, this message translates to:
+  /// **'Mode 3'**
+  String get spiMode3;
+
+  /// SPI latch up option
+  ///
+  /// In en, this message translates to:
+  /// **'Latch UP'**
+  String get spiLatchUp;
+
+  /// SPI latch down option
+  ///
+  /// In en, this message translates to:
+  /// **'Latch DOWN'**
+  String get spiLatchDown;
+
+  /// Title for FFB diagnostics tool
   ///
   /// In en, this message translates to:
   /// **'FFB Diagnostics'**
   String get toolsFfbDiagnostics;
 
-  /// No description provided for @toolsFfbDesc.
+  /// Description for FFB diagnostics
   ///
   /// In en, this message translates to:
   /// **'Test Force Feedback effects directly from the hardware.'**
   String get toolsFfbDesc;
 
-  /// No description provided for @toolsConstantForce.
+  /// Label for constant force test
   ///
   /// In en, this message translates to:
   /// **'Constant Force'**
   String get toolsConstantForce;
 
-  /// No description provided for @toolsSineWave.
+  /// Label for sine wave test
   ///
   /// In en, this message translates to:
   /// **'Sine Wave'**
   String get toolsSineWave;
 
-  /// No description provided for @toolsDampingEffect.
+  /// Label for damping effect test
   ///
   /// In en, this message translates to:
   /// **'Damping Effect'**
   String get toolsDampingEffect;
 
-  /// No description provided for @toolsStopAll.
+  /// Button label to stop all effects
   ///
   /// In en, this message translates to:
   /// **'STOP ALL'**
   String get toolsStopAll;
 
-  /// No description provided for @toolsMaintenance.
+  /// Title for maintenance tool
   ///
   /// In en, this message translates to:
   /// **'Maintenance'**
   String get toolsMaintenance;
 
-  /// No description provided for @toolsMaintenanceDesc.
+  /// Description for maintenance tool
   ///
   /// In en, this message translates to:
   /// **'Hardware operations and factory reset.'**
   String get toolsMaintenanceDesc;
 
-  /// No description provided for @toolsRecalibrate.
+  /// Button label to recalibrate
   ///
   /// In en, this message translates to:
   /// **'Recalibrate Center'**
   String get toolsRecalibrate;
 
-  /// No description provided for @toolsEnterDfu.
+  /// Button label to enter DFU
   ///
   /// In en, this message translates to:
   /// **'Enter Bootloader (DFU)'**
   String get toolsEnterDfu;
 
-  /// No description provided for @toolsFactoryReset.
+  /// Button label for factory reset
   ///
   /// In en, this message translates to:
   /// **'Factory Reset'**
   String get toolsFactoryReset;
 
-  /// No description provided for @toolsMappingService.
+  /// Title for mapping service tool
   ///
   /// In en, this message translates to:
   /// **'Auto-Input Mapping Service'**
   String get toolsMappingService;
 
-  /// No description provided for @toolsMappingDesc.
+  /// Description for mapping service tool
   ///
   /// In en, this message translates to:
   /// **'Enable the keyboard and button emulation background service.'**
   String get toolsMappingDesc;
 
-  /// No description provided for @statusServiceActive.
+  /// Status text when service is active
   ///
   /// In en, this message translates to:
   /// **'Service Active'**
   String get statusServiceActive;
 
-  /// No description provided for @statusServiceInactive.
+  /// Status text when service is inactive
   ///
   /// In en, this message translates to:
   /// **'Service Inactive'**
   String get statusServiceInactive;
 
-  /// No description provided for @startService.
+  /// Button label to start service
   ///
   /// In en, this message translates to:
   /// **'START SERVICE'**
   String get startService;
 
-  /// No description provided for @stopService.
+  /// Button label to stop service
   ///
   /// In en, this message translates to:
   /// **'STOP SERVICE'**
   String get stopService;
 
-  /// No description provided for @settingsUI.
+  /// Title for UI settings
   ///
   /// In en, this message translates to:
   /// **'User Interface'**
   String get settingsUI;
 
-  /// No description provided for @settingsLanguage.
+  /// Label for language setting
   ///
   /// In en, this message translates to:
   /// **'Language'**
   String get settingsLanguage;
 
-  /// No description provided for @settingsUIFont.
+  /// Label for font family setting
   ///
   /// In en, this message translates to:
   /// **'UI Font Family'**
   String get settingsUIFont;
 
-  /// No description provided for @settingsFontSize.
+  /// Label for font size setting
   ///
   /// In en, this message translates to:
   /// **'Font Size'**
   String get settingsFontSize;
 
-  /// No description provided for @settingsAccentColor.
+  /// Label for accent color setting
   ///
   /// In en, this message translates to:
   /// **'Accent Color'**
   String get settingsAccentColor;
 
-  /// No description provided for @settingsNotifications.
+  /// Title for notifications settings
   ///
   /// In en, this message translates to:
   /// **'Toasts & Notifications'**
   String get settingsNotifications;
 
-  /// No description provided for @settingsToastPosition.
+  /// Label for toast position setting
   ///
   /// In en, this message translates to:
   /// **'Toast Position'**
   String get settingsToastPosition;
 
-  /// No description provided for @settingsToastPositionTopRight.
+  /// Option for top right toast
   ///
   /// In en, this message translates to:
   /// **'Top Right'**
   String get settingsToastPositionTopRight;
 
-  /// No description provided for @settingsToastPositionBottomRight.
+  /// Option for bottom right toast
   ///
   /// In en, this message translates to:
   /// **'Bottom Right'**
   String get settingsToastPositionBottomRight;
 
-  /// No description provided for @settingsToastPositionTopLeft.
+  /// Option for top left toast
   ///
   /// In en, this message translates to:
   /// **'Top Left'**
   String get settingsToastPositionTopLeft;
 
-  /// No description provided for @settingsToastPositionBottomLeft.
+  /// Option for bottom left toast
   ///
   /// In en, this message translates to:
   /// **'Bottom Left'**
   String get settingsToastPositionBottomLeft;
 
-  /// No description provided for @settingsToastMargin.
+  /// Label for toast margin setting
   ///
   /// In en, this message translates to:
   /// **'Toast Margin'**
   String get settingsToastMargin;
 
-  /// No description provided for @settingsAdvanced.
+  /// Title for advanced settings
   ///
   /// In en, this message translates to:
   /// **'Advanced Settings'**
   String get settingsAdvanced;
 
-  /// No description provided for @settingsMinLogLevel.
+  /// Label for log level setting
   ///
   /// In en, this message translates to:
   /// **'Minimum Log Level'**
   String get settingsMinLogLevel;
 
-  /// No description provided for @settingsMinLogLevelDesc.
+  /// Description for log level setting
   ///
   /// In en, this message translates to:
   /// **'Controls how many logs are captured.'**
   String get settingsMinLogLevelDesc;
 
-  /// No description provided for @settingsDebugMode.
+  /// Label for debug mode switch
   ///
   /// In en, this message translates to:
   /// **'Debug Mode'**
   String get settingsDebugMode;
 
-  /// No description provided for @settingsDebugDesc.
+  /// Description for debug mode
   ///
   /// In en, this message translates to:
   /// **'Enable additional diagnostics UI.'**
   String get settingsDebugDesc;
 
-  /// No description provided for @appInfo.
+  /// Title for app info section
   ///
   /// In en, this message translates to:
   /// **'Application Info'**
   String get appInfo;
 
-  /// No description provided for @settingsVersion.
+  /// Label for app version
   ///
   /// In en, this message translates to:
   /// **'App Version'**
   String get settingsVersion;
 
-  /// No description provided for @settingsBuildDate.
+  /// Label for build date
   ///
   /// In en, this message translates to:
   /// **'Build Date'**
   String get settingsBuildDate;
 
-  /// No description provided for @appDeveloper.
+  /// Label for developer
   ///
   /// In en, this message translates to:
   /// **'Developer'**
   String get appDeveloper;
 
-  /// No description provided for @appContact.
+  /// Label for contact info
   ///
   /// In en, this message translates to:
   /// **'Contact'**
   String get appContact;
 
-  /// No description provided for @labelsAutoScroll.
+  /// Label for auto-scroll checkbox
   ///
   /// In en, this message translates to:
   /// **'Auto-scroll'**
   String get labelsAutoScroll;
 
-  /// No description provided for @buttonsClear.
+  /// Button label for clear
   ///
   /// In en, this message translates to:
   /// **'Clear'**
   String get buttonsClear;
 
-  /// No description provided for @buttonsExport.
+  /// Button label for export
   ///
   /// In en, this message translates to:
   /// **'Export'**
   String get buttonsExport;
 
-  /// No description provided for @licenseInfo.
+  /// Title for license info section
   ///
   /// In en, this message translates to:
   /// **'License Information'**
   String get licenseInfo;
 
-  /// No description provided for @licenseDeviceId.
+  /// Label for device ID
   ///
   /// In en, this message translates to:
   /// **'Device ID'**
   String get licenseDeviceId;
 
-  /// No description provided for @licenseSerialKey.
+  /// Label for serial key
   ///
   /// In en, this message translates to:
   /// **'Serial Key'**
   String get licenseSerialKey;
 
-  /// No description provided for @licenseActivation.
+  /// Title for activation section
   ///
   /// In en, this message translates to:
   /// **'Activation'**
   String get licenseActivation;
 
-  /// No description provided for @licenseSerialPlaceholder.
+  /// Placeholder for serial key input
   ///
   /// In en, this message translates to:
   /// **'Enter Serial Key'**
   String get licenseSerialPlaceholder;
 
-  /// No description provided for @licenseSerialPlaceholderDesc.
+  /// Description for serial key input
   ///
   /// In en, this message translates to:
   /// **'Enter your serial key to unlock full features.'**
   String get licenseSerialPlaceholderDesc;
 
-  /// No description provided for @statusActivated.
+  /// Status text when licensed
   ///
   /// In en, this message translates to:
   /// **'Activated'**
   String get statusActivated;
 
-  /// No description provided for @statusTrial.
+  /// Status text when trial
   ///
   /// In en, this message translates to:
   /// **'Trial / Evaluation'**
   String get statusTrial;
 
-  /// No description provided for @buttonsActivate.
+  /// Button label for activate
   ///
   /// In en, this message translates to:
   /// **'ACTIVATE'**
   String get buttonsActivate;
 
-  /// No description provided for @buttonsImport.
+  /// Button label for import license file
   ///
   /// In en, this message translates to:
   /// **'IMPORT FILE'**
   String get buttonsImport;
 
-  /// No description provided for @testToastMessage.
+  /// Test toast message content
   ///
   /// In en, this message translates to:
   /// **'This is a test notification! 🎉'**
   String get testToastMessage;
 
-  /// No description provided for @buttonsTestToast.
+  /// Button to test toast notification
   ///
   /// In en, this message translates to:
   /// **'TEST TOAST'**
   String get buttonsTestToast;
 
-  /// No description provided for @helpMotionRange.
+  /// Help text for motion range
   ///
   /// In en, this message translates to:
   /// **'Range of motion where device reports value change. Corresponds to ENCODER range.'**
   String get helpMotionRange;
 
-  /// No description provided for @helpTotalStrength.
+  /// Help text for total strength
   ///
   /// In en, this message translates to:
   /// **'Global Strength: Defines the maximum output power of all effects.'**
   String get helpTotalStrength;
 
-  /// No description provided for @helpStaticDampening.
+  /// Help text for static dampening
   ///
   /// In en, this message translates to:
   /// **'Adds dampening force in normal range of motion. Tries to resist movement.'**
   String get helpStaticDampening;
 
-  /// No description provided for @helpDynamicDampening.
+  /// Help text for dynamic dampening
   ///
   /// In en, this message translates to:
   /// **'Additional dampening force in normal range. Depends on complex rules.'**
   String get helpDynamicDampening;
 
-  /// No description provided for @helpPowerLimit.
+  /// Help text for power limit
   ///
   /// In en, this message translates to:
   /// **'Controls overall device power. Depends on PSU power and motor heating.'**
   String get helpPowerLimit;
 
-  /// No description provided for @helpBrakingLimit.
+  /// Help text for braking limit
   ///
   /// In en, this message translates to:
   /// **'Dissipating excess voltage on braking resistor prevents PSU shutdown.'**
   String get helpBrakingLimit;
 
-  /// No description provided for @helpPolePairs.
+  /// Help text for pole pairs
   ///
   /// In en, this message translates to:
   /// **'Number of motor pole pairs (magnets ÷ 2). Hoverboard motors usually have 15.'**
   String get helpPolePairs;
 
-  /// No description provided for @helpAmplifierGain.
+  /// Help text for amplifier gain
   ///
   /// In en, this message translates to:
   /// **'Sensitivity adjustment for the motor driver.'**
   String get helpAmplifierGain;
 
-  /// No description provided for @helpPGain.
+  /// Help text for P gain
   ///
   /// In en, this message translates to:
   /// **'Proportional (P): Defines how fast the motor reacts to position error.'**
   String get helpPGain;
 
-  /// No description provided for @helpIGain.
+  /// Help text for I gain
   ///
   /// In en, this message translates to:
   /// **'Integral gain to limit steady-state error.'**
   String get helpIGain;
 
-  /// No description provided for @helpEncoderDir.
+  /// Help text for invert encoder
   ///
   /// In en, this message translates to:
   /// **'Inverts the motor encoder reading.'**
   String get helpEncoderDir;
 
-  /// No description provided for @helpForceDir.
+  /// Help text for invert force
   ///
   /// In en, this message translates to:
   /// **'Inverts the output force direction.'**
   String get helpForceDir;
 
-  /// No description provided for @helpDebugTorque.
+  /// Help text for debug torque
   ///
   /// In en, this message translates to:
   /// **'Sends raw torque values to logs for debugging.'**
   String get helpDebugTorque;
 
-  /// No description provided for @helpCalibrationSpeed.
+  /// Help text for calibration speed
   ///
   /// In en, this message translates to:
   /// **'Movement speed during calibration.'**
   String get helpCalibrationSpeed;
 
-  /// No description provided for @helpCalibrationMagnitude.
+  /// Help text for calibration magnitude
   ///
   /// In en, this message translates to:
   /// **'Power with which starting calibration sequence performs.'**
   String get helpCalibrationMagnitude;
 
-  /// No description provided for @helpEncoderCpr.
+  /// Help text for encoder CPR
   ///
   /// In en, this message translates to:
   /// **'Counts Per Revolution (CPR) of the encoder.'**
   String get helpEncoderCpr;
 
-  /// No description provided for @helpSpeedBuffer.
+  /// Help text for speed buffer
   ///
   /// In en, this message translates to:
   /// **'Size of the buffer used to smooth speed calculation.'**
   String get helpSpeedBuffer;
 
-  /// No description provided for @helpPositionSmoothing.
+  /// Help text for position smoothing
   ///
   /// In en, this message translates to:
   /// **'Smoothing factor for position signal (0-255).'**
   String get helpPositionSmoothing;
 
-  /// No description provided for @axisRawValue.
+  /// Label for raw axis value
   ///
   /// In en, this message translates to:
   /// **'Raw Value'**
   String get axisRawValue;
 
-  /// No description provided for @axisMin.
+  /// Label for axis min
   ///
   /// In en, this message translates to:
   /// **'Min'**
   String get axisMin;
 
-  /// No description provided for @axisMax.
+  /// Label for axis max
   ///
   /// In en, this message translates to:
   /// **'Max'**
   String get axisMax;
 
-  /// No description provided for @axisInvert.
+  /// Label for axis invert
   ///
   /// In en, this message translates to:
   /// **'Invert'**
   String get axisInvert;
 
-  /// No description provided for @axisSmoothing.
+  /// Label for axis smoothing
   ///
   /// In en, this message translates to:
   /// **'Smoothing'**
   String get axisSmoothing;
 
-  /// No description provided for @axisEditMapping.
+  /// Button label to edit axis mapping
   ///
   /// In en, this message translates to:
   /// **'Edit Mapping'**
   String get axisEditMapping;
 
-  /// No description provided for @helpAxisMin.
+  /// Help text for axis min
   ///
   /// In en, this message translates to:
   /// **'Minimum value detected for this axis.'**
   String get helpAxisMin;
 
-  /// No description provided for @helpAxisMax.
+  /// Help text for axis max
   ///
   /// In en, this message translates to:
   /// **'Maximum value detected for this axis.'**
   String get helpAxisMax;
 
-  /// No description provided for @helpAxisSmoothing.
+  /// Help text for axis smoothing
   ///
   /// In en, this message translates to:
   /// **'Smoothing factor for the analog signal.'**
   String get helpAxisSmoothing;
 
-  /// No description provided for @helpAxisInvert.
+  /// Help text for axis invert
   ///
   /// In en, this message translates to:
   /// **'Invert the axis direction.'**
   String get helpAxisInvert;
 
-  /// No description provided for @helpToolsFfb.
+  /// Help text for effect motion range
+  ///
+  /// In en, this message translates to:
+  /// **'Range of motion for the effects loop.'**
+  String get helpEffectMotionRange;
+
+  /// Help text for total strength effect
+  ///
+  /// In en, this message translates to:
+  /// **'Master gain for all effects.'**
+  String get helpEffectTotalStrength;
+
+  /// Help text for soft stop strength
+  ///
+  /// In en, this message translates to:
+  /// **'Force applied when reaching the soft stop limit.'**
+  String get helpEffectSoftStopStrength;
+
+  /// Help text for soft stop range
+  ///
+  /// In en, this message translates to:
+  /// **'Degrees before the limit where the soft stop begins.'**
+  String get helpEffectSoftStopRange;
+
+  /// Help text for soft stop dampening
+  ///
+  /// In en, this message translates to:
+  /// **'Dampening applied during soft stop.'**
+  String get helpEffectSoftStopDampening;
+
+  /// Help text for integrated spring
+  ///
+  /// In en, this message translates to:
+  /// **'Constant centering spring force.'**
+  String get helpEffectIntegratedSpring;
+
+  /// Help text for static dampening
+  ///
+  /// In en, this message translates to:
+  /// **'Resistance to movement based on speed.'**
+  String get helpEffectStaticDampening;
+
+  /// Help text for dynamic dampening
+  ///
+  /// In en, this message translates to:
+  /// **'Resistance that scales with other effects.'**
+  String get helpEffectDynamicDampening;
+
+  /// Help text for DX constant force
+  ///
+  /// In en, this message translates to:
+  /// **'Strength of DirectX Constant Force effects.'**
+  String get helpEffectDxConstant;
+
+  /// Help text for DX periodic force
+  ///
+  /// In en, this message translates to:
+  /// **'Strength of DirectX Periodic effects.'**
+  String get helpEffectDxPeriodic;
+
+  /// Help text for DX spring force
+  ///
+  /// In en, this message translates to:
+  /// **'Strength of DirectX Spring effects.'**
+  String get helpEffectDxSpring;
+
+  /// Help text for invert game force
+  ///
+  /// In en, this message translates to:
+  /// **'Invert the direction of game-generated forces.'**
+  String get helpEffectInvertForce;
+
+  /// Help text for FFB tools
   ///
   /// In en, this message translates to:
   /// **'Test individual FFB effects. Sliders reset to 0 upon release.'**
   String get helpToolsFfb;
 
-  /// No description provided for @helpToolsMaintenance.
+  /// Help text for maintenance tools
   ///
   /// In en, this message translates to:
   /// **'DANGER: These operations can restart or wipe your settings.'**
   String get helpToolsMaintenance;
 
-  /// No description provided for @helpToolsMapping.
+  /// Help text for mapping service tool
   ///
   /// In en, this message translates to:
   /// **'Background service to map hardware inputs to virtual keyboard/buttons.'**

@@ -1,193 +1,847 @@
 {
+  "@@locale": "en",
   "monitorTorqueTitle": "Torque Monitor",
+  "@monitorTorqueTitle": {
+    "description": "Title for the torque monitoring section"
+  },
   "monitorOrientationVertical": "Vertical",
+  "@monitorOrientationVertical": {
+    "description": "Label for vertical orientation option"
+  },
   "monitorOrientationHorizontal": "Horizontal",
+  "@monitorOrientationHorizontal": {
+    "description": "Label for horizontal orientation option"
+  },
   "monitorExpand": "Expand",
+  "@monitorExpand": {
+    "description": "Tooltip for expanding the monitor"
+  },
   "monitorCollapse": "Collapse",
+  "@monitorCollapse": {
+    "description": "Tooltip for collapsing the monitor"
+  },
   "monitorPopout": "Popout",
+  "@monitorPopout": {
+    "description": "Tooltip for popping out the monitor window"
+  },
   "monitorTorqueHorizontal": "Torque (Horizontal)",
+  "@monitorTorqueHorizontal": {
+    "description": "Label for horizontal torque graph"
+  },
   "monitorTorqueVertical": "Torque (Vertical)",
+  "@monitorTorqueVertical": {
+    "description": "Label for vertical torque graph"
+  },
   "labelsFfbActive": "Enable Force Feedback",
+  "@labelsFfbActive": {
+    "description": "Label for FFB enable switch"
+  },
   "statusConnected": "CONNECTED",
+  "@statusConnected": {
+    "description": "Status text when device is connected"
+  },
   "statusDisconnected": "DISCONNECTED",
+  "@statusDisconnected": {
+    "description": "Status text when device is disconnected"
+  },
   "statusLabel": "Status",
+  "@statusLabel": {
+    "description": "Label for connection status"
+  },
   "realtimeData": "REALTIME DATA",
+  "@realtimeData": {
+    "description": "Section header for realtime data"
+  },
   "monitorTodo": "Todo: Analog Monitor & Buttons",
+  "@monitorTodo": {
+    "description": "Placeholder text for unimplemented features"
+  },
   "monitorAnalog": "Analog Inputs",
+  "@monitorAnalog": {
+    "description": "Title for analog inputs monitor"
+  },
   "monitorButtons": "Buttons",
+  "@monitorButtons": {
+    "description": "Title for buttons monitor"
+  },
   "tabsMonitor": "Monitor",
+  "@tabsMonitor": {
+    "description": "Name of the Monitor tab"
+  },
   "tabsEffects": "Effects",
+  "@tabsEffects": {
+    "description": "Name of the Effects tab"
+  },
   "tabsHardware": "Hardware",
+  "@tabsHardware": {
+    "description": "Name of the Hardware tab"
+  },
   "tabsProtocol": "Protocol",
+  "@tabsProtocol": {
+    "description": "Name of the Protocol tab"
+  },
   "tabsPins": "Pins",
+  "@tabsPins": {
+    "description": "Name of the Pins tab"
+  },
   "tabsButtons": "Buttons",
+  "@tabsButtons": {
+    "description": "Name of the Buttons tab"
+  },
   "tabsInputs": "Inputs",
+  "@tabsInputs": {
+    "description": "Name of the Inputs tab"
+  },
   "tabsLicense": "License",
+  "@tabsLicense": {
+    "description": "Name of the License tab"
+  },
   "tabsTools": "Tools",
+  "@tabsTools": {
+    "description": "Name of the Tools tab"
+  },
   "tabsLogs": "Logs",
+  "@tabsLogs": {
+    "description": "Name of the Logs tab"
+  },
   "tabsSettings": "Settings",
+  "@tabsSettings": {
+    "description": "Name of the Settings tab"
+  },
   "groupGeneral": "General",
+  "@groupGeneral": {
+    "description": "Title for general settings group"
+  },
   "groupSoftStop": "Soft Stop",
+  "@groupSoftStop": {
+    "description": "Title for soft stop settings group"
+  },
   "groupDampening": "Dampening",
+  "@groupDampening": {
+    "description": "Title for dampening settings group"
+  },
   "groupDirectX": "DirectX",
+  "@groupDirectX": {
+    "description": "Title for DirectX settings group"
+  },
   "groupPower": "Power",
+  "@groupPower": {
+    "description": "Title for power settings group"
+  },
   "groupAdvanced": "Advanced",
+  "@groupAdvanced": {
+    "description": "Title for advanced settings group"
+  },
   "effectMotionRange": "Motion Range",
+  "@effectMotionRange": {
+    "description": "Label for motion range slider"
+  },
   "effectTotalStrength": "Total Strength",
+  "@effectTotalStrength": {
+    "description": "Label for total strength slider"
+  },
   "effectSoftStopStrength": "Soft Stop Strength",
+  "@effectSoftStopStrength": {
+    "description": "Label for soft stop strength slider"
+  },
   "effectSoftStopRange": "Soft Stop Range",
+  "@effectSoftStopRange": {
+    "description": "Label for soft stop range slider"
+  },
   "effectSoftStopDampening": "Soft Stop Dampening",
+  "@effectSoftStopDampening": {
+    "description": "Label for soft stop dampening slider"
+  },
   "effectIntegratedSpring": "Integrated Spring",
+  "@effectIntegratedSpring": {
+    "description": "Label for integrated spring slider"
+  },
   "effectStaticDampening": "Static Dampening",
+  "@effectStaticDampening": {
+    "description": "Label for static dampening slider"
+  },
   "effectDynamicDampening": "Dynamic Dampening",
+  "@effectDynamicDampening": {
+    "description": "Label for dynamic dampening slider"
+  },
   "effectDxConstant": "DirectX Constant",
+  "@effectDxConstant": {
+    "description": "Label for DirectX constant force slider"
+  },
   "effectDxPeriodic": "DirectX Periodic",
+  "@effectDxPeriodic": {
+    "description": "Label for DirectX periodic force slider"
+  },
   "effectDxSpring": "DirectX Spring",
+  "@effectDxSpring": {
+    "description": "Label for DirectX spring force slider"
+  },
   "effectInvertForce": "Invert Game Force",
+  "@effectInvertForce": {
+    "description": "Label for invert force switch"
+  },
   "hwPolePairs": "Pole Pairs",
+  "@hwPolePairs": {
+    "description": "Label for pole pairs slider"
+  },
   "hwEncoderDir": "Invert Encoder Direction",
+  "@hwEncoderDir": {
+    "description": "Label for invert encoder direction switch"
+  },
   "hwForceDir": "Invert Force Direction",
+  "@hwForceDir": {
+    "description": "Label for invert force direction switch"
+  },
   "hwDebugTorque": "Enable Debug Torque",
+  "@hwDebugTorque": {
+    "description": "Label for debug torque switch"
+  },
   "hwCalibrationSpeed": "Calibration Speed",
+  "@hwCalibrationSpeed": {
+    "description": "Label for calibration speed slider"
+  },
   "hwCalibrationMagnitude": "Calibration Magnitude",
+  "@hwCalibrationMagnitude": {
+    "description": "Label for calibration magnitude slider"
+  },
   "hwPGain": "Proportional Gain (P)",
+  "@hwPGain": {
+    "description": "Label for P gain slider"
+  },
   "hwIGain": "Integral Gain (I)",
+  "@hwIGain": {
+    "description": "Label for I gain slider"
+  },
   "hwPositionSmoothing": "Position Smoothing",
+  "@hwPositionSmoothing": {
+    "description": "Label for position smoothing slider"
+  },
   "hwSpeedBuffer": "Speed Buffer Size",
+  "@hwSpeedBuffer": {
+    "description": "Label for speed buffer size slider"
+  },
   "groupPID": "PID Controller",
+  "@groupPID": {
+    "description": "Title for PID controller group"
+  },
   "groupPIDDesc": "Advanced motor control loop tuning.",
+  "@groupPIDDesc": {
+    "description": "Description for PID controller group"
+  },
   "groupMotor": "Motor & Power",
+  "@groupMotor": {
+    "description": "Title for motor and power group"
+  },
   "hwAdvanced": "Precision & Filtering",
+  "@hwAdvanced": {
+    "description": "Title for precision and filtering group"
+  },
   "hwPowerLimit": "Power Limit",
+  "@hwPowerLimit": {
+    "description": "Label for power limit slider"
+  },
   "hwBrakingLimit": "Braking Limit",
+  "@hwBrakingLimit": {
+    "description": "Label for braking limit slider"
+  },
   "hwAmplifierGain": "Amplifier Gain",
+  "@hwAmplifierGain": {
+    "description": "Label for amplifier gain slider"
+  },
   "hwEncoderCpr": "Encoder CPR",
+  "@hwEncoderCpr": {
+    "description": "Label for encoder CPR slider"
+  },
   "hwMechConfig": "Mechanical Setup",
+  "@hwMechConfig": {
+    "description": "Title for mechanical setup group"
+  },
   "hwCalibration": "Calibration",
+  "@hwCalibration": {
+    "description": "Title for calibration group"
+  },
   "save": "SAVE",
+  "@save": {
+    "description": "Button label for save"
+  },
   "reboot": "REBOOT",
+  "@reboot": {
+    "description": "Button label for reboot"
+  },
   "resetCenter": "RESET CENTER",
+  "@resetCenter": {
+    "description": "Button label for reset center"
+  },
   "groupExtension": "Extension Mode",
+  "@groupExtension": {
+    "description": "Title for extension mode group"
+  },
   "groupSPI": "SPI Configuration",
+  "@groupSPI": {
+    "description": "Title for SPI configuration group"
+  },
   "settingsExtMode": "Secondary Peripheral",
+  "@settingsExtMode": {
+    "description": "Label for extension mode selector"
+  },
   "settingsSpiMode": "SPI Mode",
+  "@settingsSpiMode": {
+    "description": "Label for SPI mode selector"
+  },
   "settingsSpiLatch": "CS/Latch Mode",
+  "@settingsSpiLatch": {
+    "description": "Label for SPI latch mode selector"
+  },
   "settingsSpiLatchDelay": "Latch Delay",
+  "@settingsSpiLatchDelay": {
+    "description": "Label for latch delay slider"
+  },
   "settingsSpiPulse": "Clock Pulse Length",
+  "@settingsSpiPulse": {
+    "description": "Label for clock pulse length slider"
+  },
   "modeNone": "Standalone (Direct)",
+  "@modeNone": {
+    "description": "Option for standalone mode"
+  },
   "modeSpiCustom": "SPI Custom / General",
+  "@modeSpiCustom": {
+    "description": "Option for SPI custom mode"
+  },
   "modeSpi3xCD4021": "SPI 3x CD4021 (TM Style)",
+  "@modeSpi3xCD4021": {
+    "description": "Option for SPI CD4021 mode"
+  },
   "modeSpi3xSN74HC165": "SPI 3x SN74HC165",
+  "@modeSpi3xSN74HC165": {
+    "description": "Option for SPI SN74HC165 mode"
+  },
+  "modeSpiTmStyle": "SPI TM Style",
+  "@modeSpiTmStyle": {
+    "description": "Option for SPI TM Style mode"
+  },
   "modeSpiVPC": "Virpil / VPC Grip SPI",
+  "@modeSpiVPC": {
+    "description": "Option for SPI VPC mode"
+  },
   "protocolDescTitle": "Description",
+  "@protocolDescTitle": {
+    "description": "Title for protocol description"
+  },
   "protocolCompatTitle": "Compatibility",
+  "@protocolCompatTitle": {
+    "description": "Title for protocol compatibility"
+  },
   "protocolConfigTitle": "Configuration",
+  "@protocolConfigTitle": {
+    "description": "Title for protocol configuration"
+  },
   "protocolTipsTitle": "Tips",
+  "@protocolTipsTitle": {
+    "description": "Title for protocol tips"
+  },
   "protocolDescNone": "Stand-alone mode. All inputs come directly from the main pins.",
+  "@protocolDescNone": {
+    "description": "Description for standalone mode"
+  },
+  "protocolCompatNone": "Compatible with standard direct inputs.",
+  "@protocolCompatNone": {
+    "description": "Compatibility info for standalone mode"
+  },
+  "protocolTipsNone": "Use high quality shielded cables for better performance.",
+  "@protocolTipsNone": {
+    "description": "Tips for standalone mode"
+  },
   "protocolDescVpc": "Emulates a Virpil Alpha/WarBRD grip. Connects via SPI to an external MCU.",
+  "@protocolDescVpc": {
+    "description": "Description for VPC mode"
+  },
   "protocolTipsVpc": "Make sure to connect MISO, CLK and CS pins correctly.",
+  "@protocolTipsVpc": {
+    "description": "Tips for VPC mode"
+  },
   "protocolCompatVpc": "Compatible with VPC/Virpil protocol. Supports up to 128 buttons and 8 axes.",
+  "@protocolCompatVpc": {
+    "description": "Compatibility info for VPC mode"
+  },
   "btnLabel": "Button",
+  "@btnLabel": {
+    "description": "Label prefix for buttons"
+  },
   "btnModeNone": "None",
+  "@btnModeNone": {
+    "description": "Button mode none"
+  },
   "btnModeNormal": "Normal",
+  "@btnModeNormal": {
+    "description": "Button mode normal"
+  },
   "btnModeInverted": "Inverted",
+  "@btnModeInverted": {
+    "description": "Button mode inverted"
+  },
   "btnModePulse": "Pulse",
+  "@btnModePulse": {
+    "description": "Button mode pulse"
+  },
   "pinLabel": "Pin",
+  "@pinLabel": {
+    "description": "Label prefix for pins"
+  },
   "pinModeNone": "None",
+  "@pinModeNone": {
+    "description": "Pin mode none"
+  },
   "pinModeGPIO": "Digital Input (GPIO)",
+  "@pinModeGPIO": {
+    "description": "Pin mode GPIO"
+  },
   "pinModeAnalog": "Analog Input (ADC)",
+  "@pinModeAnalog": {
+    "description": "Pin mode ADC"
+  },
   "pinModeSpiCs": "SPI Chip Select (CS)",
+  "@pinModeSpiCs": {
+    "description": "Pin mode SPI CS"
+  },
   "pinModeSpiSck": "SPI Clock (SCK)",
+  "@pinModeSpiSck": {
+    "description": "Pin mode SPI SCK"
+  },
   "pinModeSpiMiso": "SPI MISO",
+  "@pinModeSpiMiso": {
+    "description": "Pin mode SPI MISO"
+  },
   "pinModeEnableEffects": "Enable Effects Input",
+  "@pinModeEnableEffects": {
+    "description": "Pin mode enable effects"
+  },
   "pinModeCenterReset": "Reset Center Input",
+  "@pinModeCenterReset": {
+    "description": "Pin mode reset center"
+  },
   "pinModeBrakingPwm": "Braking PWM Output",
+  "@pinModeBrakingPwm": {
+    "description": "Pin mode braking PWM"
+  },
   "pinModeEffectLed": "Effect LED Support",
+  "@pinModeEffectLed": {
+    "description": "Pin mode effect LED"
+  },
   "pinModeReboot": "Reboot Input",
+  "@pinModeReboot": {
+    "description": "Pin mode reboot"
+  },
+  "spiMode0": "Mode 0",
+  "@spiMode0": {
+    "description": "SPI mode 0 option"
+  },
+  "spiMode1": "Mode 1",
+  "@spiMode1": {
+    "description": "SPI mode 1 option"
+  },
+  "spiMode2": "Mode 2",
+  "@spiMode2": {
+    "description": "SPI mode 2 option"
+  },
+  "spiMode3": "Mode 3",
+  "@spiMode3": {
+    "description": "SPI mode 3 option"
+  },
+  "spiLatchUp": "Latch UP",
+  "@spiLatchUp": {
+    "description": "SPI latch up option"
+  },
+  "spiLatchDown": "Latch DOWN",
+  "@spiLatchDown": {
+    "description": "SPI latch down option"
+  },
   "toolsFfbDiagnostics": "FFB Diagnostics",
+  "@toolsFfbDiagnostics": {
+    "description": "Title for FFB diagnostics tool"
+  },
   "toolsFfbDesc": "Test Force Feedback effects directly from the hardware.",
+  "@toolsFfbDesc": {
+    "description": "Description for FFB diagnostics"
+  },
   "toolsConstantForce": "Constant Force",
+  "@toolsConstantForce": {
+    "description": "Label for constant force test"
+  },
   "toolsSineWave": "Sine Wave",
+  "@toolsSineWave": {
+    "description": "Label for sine wave test"
+  },
   "toolsDampingEffect": "Damping Effect",
+  "@toolsDampingEffect": {
+    "description": "Label for damping effect test"
+  },
   "toolsStopAll": "STOP ALL",
+  "@toolsStopAll": {
+    "description": "Button label to stop all effects"
+  },
   "toolsMaintenance": "Maintenance",
+  "@toolsMaintenance": {
+    "description": "Title for maintenance tool"
+  },
   "toolsMaintenanceDesc": "Hardware operations and factory reset.",
+  "@toolsMaintenanceDesc": {
+    "description": "Description for maintenance tool"
+  },
   "toolsRecalibrate": "Recalibrate Center",
+  "@toolsRecalibrate": {
+    "description": "Button label to recalibrate"
+  },
   "toolsEnterDfu": "Enter Bootloader (DFU)",
+  "@toolsEnterDfu": {
+    "description": "Button label to enter DFU"
+  },
   "toolsFactoryReset": "Factory Reset",
+  "@toolsFactoryReset": {
+    "description": "Button label for factory reset"
+  },
   "toolsMappingService": "Auto-Input Mapping Service",
+  "@toolsMappingService": {
+    "description": "Title for mapping service tool"
+  },
   "toolsMappingDesc": "Enable the keyboard and button emulation background service.",
+  "@toolsMappingDesc": {
+    "description": "Description for mapping service tool"
+  },
   "statusServiceActive": "Service Active",
+  "@statusServiceActive": {
+    "description": "Status text when service is active"
+  },
   "statusServiceInactive": "Service Inactive",
+  "@statusServiceInactive": {
+    "description": "Status text when service is inactive"
+  },
   "startService": "START SERVICE",
+  "@startService": {
+    "description": "Button label to start service"
+  },
   "stopService": "STOP SERVICE",
+  "@stopService": {
+    "description": "Button label to stop service"
+  },
   "settingsUI": "User Interface",
+  "@settingsUI": {
+    "description": "Title for UI settings"
+  },
   "settingsLanguage": "Language",
+  "@settingsLanguage": {
+    "description": "Label for language setting"
+  },
   "settingsUIFont": "UI Font Family",
+  "@settingsUIFont": {
+    "description": "Label for font family setting"
+  },
   "settingsFontSize": "Font Size",
+  "@settingsFontSize": {
+    "description": "Label for font size setting"
+  },
   "settingsAccentColor": "Accent Color",
+  "@settingsAccentColor": {
+    "description": "Label for accent color setting"
+  },
   "settingsNotifications": "Toasts & Notifications",
+  "@settingsNotifications": {
+    "description": "Title for notifications settings"
+  },
   "settingsToastPosition": "Toast Position",
+  "@settingsToastPosition": {
+    "description": "Label for toast position setting"
+  },
   "settingsToastPositionTopRight": "Top Right",
+  "@settingsToastPositionTopRight": {
+    "description": "Option for top right toast"
+  },
   "settingsToastPositionBottomRight": "Bottom Right",
+  "@settingsToastPositionBottomRight": {
+    "description": "Option for bottom right toast"
+  },
   "settingsToastPositionTopLeft": "Top Left",
+  "@settingsToastPositionTopLeft": {
+    "description": "Option for top left toast"
+  },
   "settingsToastPositionBottomLeft": "Bottom Left",
+  "@settingsToastPositionBottomLeft": {
+    "description": "Option for bottom left toast"
+  },
   "settingsToastMargin": "Toast Margin",
+  "@settingsToastMargin": {
+    "description": "Label for toast margin setting"
+  },
   "settingsAdvanced": "Advanced Settings",
+  "@settingsAdvanced": {
+    "description": "Title for advanced settings"
+  },
   "settingsMinLogLevel": "Minimum Log Level",
+  "@settingsMinLogLevel": {
+    "description": "Label for log level setting"
+  },
   "settingsMinLogLevelDesc": "Controls how many logs are captured.",
+  "@settingsMinLogLevelDesc": {
+    "description": "Description for log level setting"
+  },
   "settingsDebugMode": "Debug Mode",
+  "@settingsDebugMode": {
+    "description": "Label for debug mode switch"
+  },
   "settingsDebugDesc": "Enable additional diagnostics UI.",
+  "@settingsDebugDesc": {
+    "description": "Description for debug mode"
+  },
   "appInfo": "Application Info",
+  "@appInfo": {
+    "description": "Title for app info section"
+  },
   "settingsVersion": "App Version",
+  "@settingsVersion": {
+    "description": "Label for app version"
+  },
   "settingsBuildDate": "Build Date",
+  "@settingsBuildDate": {
+    "description": "Label for build date"
+  },
   "appDeveloper": "Developer",
+  "@appDeveloper": {
+    "description": "Label for developer"
+  },
   "appContact": "Contact",
-  "tabsLogs": "System Logs",
+  "@appContact": {
+    "description": "Label for contact info"
+  },
   "labelsAutoScroll": "Auto-scroll",
+  "@labelsAutoScroll": {
+    "description": "Label for auto-scroll checkbox"
+  },
   "buttonsClear": "Clear",
+  "@buttonsClear": {
+    "description": "Button label for clear"
+  },
   "buttonsExport": "Export",
+  "@buttonsExport": {
+    "description": "Button label for export"
+  },
   "licenseInfo": "License Information",
+  "@licenseInfo": {
+    "description": "Title for license info section"
+  },
   "licenseDeviceId": "Device ID",
+  "@licenseDeviceId": {
+    "description": "Label for device ID"
+  },
   "licenseSerialKey": "Serial Key",
+  "@licenseSerialKey": {
+    "description": "Label for serial key"
+  },
   "licenseActivation": "Activation",
+  "@licenseActivation": {
+    "description": "Title for activation section"
+  },
   "licenseSerialPlaceholder": "Enter Serial Key",
+  "@licenseSerialPlaceholder": {
+    "description": "Placeholder for serial key input"
+  },
   "licenseSerialPlaceholderDesc": "Enter your serial key to unlock full features.",
+  "@licenseSerialPlaceholderDesc": {
+    "description": "Description for serial key input"
+  },
   "statusActivated": "Activated",
+  "@statusActivated": {
+    "description": "Status text when licensed"
+  },
   "statusTrial": "Trial / Evaluation",
+  "@statusTrial": {
+    "description": "Status text when trial"
+  },
   "buttonsActivate": "ACTIVATE",
+  "@buttonsActivate": {
+    "description": "Button label for activate"
+  },
   "buttonsImport": "IMPORT FILE",
+  "@buttonsImport": {
+    "description": "Button label for import license file"
+  },
   "testToastMessage": "This is a test notification! 🎉",
+  "@testToastMessage": {
+    "description": "Test toast message content"
+  },
   "buttonsTestToast": "TEST TOAST",
+  "@buttonsTestToast": {
+    "description": "Button to test toast notification"
+  },
   "helpMotionRange": "Range of motion where device reports value change. Corresponds to ENCODER range.",
+  "@helpMotionRange": {
+    "description": "Help text for motion range"
+  },
   "helpTotalStrength": "Global Strength: Defines the maximum output power of all effects.",
+  "@helpTotalStrength": {
+    "description": "Help text for total strength"
+  },
   "helpStaticDampening": "Adds dampening force in normal range of motion. Tries to resist movement.",
+  "@helpStaticDampening": {
+    "description": "Help text for static dampening"
+  },
   "helpDynamicDampening": "Additional dampening force in normal range. Depends on complex rules.",
+  "@helpDynamicDampening": {
+    "description": "Help text for dynamic dampening"
+  },
   "helpPowerLimit": "Controls overall device power. Depends on PSU power and motor heating.",
+  "@helpPowerLimit": {
+    "description": "Help text for power limit"
+  },
   "helpBrakingLimit": "Dissipating excess voltage on braking resistor prevents PSU shutdown.",
+  "@helpBrakingLimit": {
+    "description": "Help text for braking limit"
+  },
   "helpPolePairs": "Number of motor pole pairs (magnets ÷ 2). Hoverboard motors usually have 15.",
+  "@helpPolePairs": {
+    "description": "Help text for pole pairs"
+  },
   "helpAmplifierGain": "Sensitivity adjustment for the motor driver.",
+  "@helpAmplifierGain": {
+    "description": "Help text for amplifier gain"
+  },
   "helpPGain": "Proportional (P): Defines how fast the motor reacts to position error.",
+  "@helpPGain": {
+    "description": "Help text for P gain"
+  },
   "helpIGain": "Integral gain to limit steady-state error.",
+  "@helpIGain": {
+    "description": "Help text for I gain"
+  },
   "helpEncoderDir": "Inverts the motor encoder reading.",
+  "@helpEncoderDir": {
+    "description": "Help text for invert encoder"
+  },
   "helpForceDir": "Inverts the output force direction.",
+  "@helpForceDir": {
+    "description": "Help text for invert force"
+  },
   "helpDebugTorque": "Sends raw torque values to logs for debugging.",
+  "@helpDebugTorque": {
+    "description": "Help text for debug torque"
+  },
   "helpCalibrationSpeed": "Movement speed during calibration.",
+  "@helpCalibrationSpeed": {
+    "description": "Help text for calibration speed"
+  },
   "helpCalibrationMagnitude": "Power with which starting calibration sequence performs.",
+  "@helpCalibrationMagnitude": {
+    "description": "Help text for calibration magnitude"
+  },
   "helpEncoderCpr": "Counts Per Revolution (CPR) of the encoder.",
+  "@helpEncoderCpr": {
+    "description": "Help text for encoder CPR"
+  },
   "helpSpeedBuffer": "Size of the buffer used to smooth speed calculation.",
+  "@helpSpeedBuffer": {
+    "description": "Help text for speed buffer"
+  },
   "helpPositionSmoothing": "Smoothing factor for position signal (0-255).",
+  "@helpPositionSmoothing": {
+    "description": "Help text for position smoothing"
+  },
   "axisRawValue": "Raw Value",
+  "@axisRawValue": {
+    "description": "Label for raw axis value"
+  },
   "axisMin": "Min",
+  "@axisMin": {
+    "description": "Label for axis min"
+  },
   "axisMax": "Max",
+  "@axisMax": {
+    "description": "Label for axis max"
+  },
   "axisInvert": "Invert",
+  "@axisInvert": {
+    "description": "Label for axis invert"
+  },
   "axisSmoothing": "Smoothing",
+  "@axisSmoothing": {
+    "description": "Label for axis smoothing"
+  },
   "axisEditMapping": "Edit Mapping",
+  "@axisEditMapping": {
+    "description": "Button label to edit axis mapping"
+  },
   "helpAxisMin": "Minimum value detected for this axis.",
+  "@helpAxisMin": {
+    "description": "Help text for axis min"
+  },
   "helpAxisMax": "Maximum value detected for this axis.",
+  "@helpAxisMax": {
+    "description": "Help text for axis max"
+  },
   "helpAxisSmoothing": "Smoothing factor for the analog signal.",
+  "@helpAxisSmoothing": {
+    "description": "Help text for axis smoothing"
+  },
   "helpAxisInvert": "Invert the axis direction.",
+  "@helpAxisInvert": {
+    "description": "Help text for axis invert"
+  },
+  "helpEffectMotionRange": "Range of motion for the effects loop.",
+  "@helpEffectMotionRange": {
+    "description": "Help text for effect motion range"
+  },
+  "helpEffectTotalStrength": "Master gain for all effects.",
+  "@helpEffectTotalStrength": {
+    "description": "Help text for total strength effect"
+  },
+  "helpEffectSoftStopStrength": "Force applied when reaching the soft stop limit.",
+  "@helpEffectSoftStopStrength": {
+    "description": "Help text for soft stop strength"
+  },
+  "helpEffectSoftStopRange": "Degrees before the limit where the soft stop begins.",
+  "@helpEffectSoftStopRange": {
+    "description": "Help text for soft stop range"
+  },
+  "helpEffectSoftStopDampening": "Dampening applied during soft stop.",
+  "@helpEffectSoftStopDampening": {
+    "description": "Help text for soft stop dampening"
+  },
+  "helpEffectIntegratedSpring": "Constant centering spring force.",
+  "@helpEffectIntegratedSpring": {
+    "description": "Help text for integrated spring"
+  },
+  "helpEffectStaticDampening": "Resistance to movement based on speed.",
+  "@helpEffectStaticDampening": {
+    "description": "Help text for static dampening"
+  },
+  "helpEffectDynamicDampening": "Resistance that scales with other effects.",
+  "@helpEffectDynamicDampening": {
+    "description": "Help text for dynamic dampening"
+  },
+  "helpEffectDxConstant": "Strength of DirectX Constant Force effects.",
+  "@helpEffectDxConstant": {
+    "description": "Help text for DX constant force"
+  },
+  "helpEffectDxPeriodic": "Strength of DirectX Periodic effects.",
+  "@helpEffectDxPeriodic": {
+    "description": "Help text for DX periodic force"
+  },
+  "helpEffectDxSpring": "Strength of DirectX Spring effects.",
+  "@helpEffectDxSpring": {
+    "description": "Help text for DX spring force"
+  },
+  "helpEffectInvertForce": "Invert the direction of game-generated forces.",
+  "@helpEffectInvertForce": {
+    "description": "Help text for invert game force"
+  },
   "helpToolsFfb": "Test individual FFB effects. Sliders reset to 0 upon release.",
+  "@helpToolsFfb": {
+    "description": "Help text for FFB tools"
+  },
   "helpToolsMaintenance": "DANGER: These operations can restart or wipe your settings.",
-  "helpToolsMapping": "Background service to map hardware inputs to virtual keyboard/buttons."
+  "@helpToolsMaintenance": {
+    "description": "Help text for maintenance tools"
+  },
+  "helpToolsMapping": "Background service to map hardware inputs to virtual keyboard/buttons.",
+  "@helpToolsMapping": {
+    "description": "Help text for mapping service tool"
+  }
 }

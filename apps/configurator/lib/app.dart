@@ -26,14 +26,20 @@ class _AppState extends State<App> {
 
   @override
   Widget build(BuildContext context) {
-    final locale = context.watch<SettingsState>().locale;
+    final settings = context.watch<SettingsState>();
+    final color = Color(
+      int.parse(settings.accentColor.replaceFirst('#', '0xFF')),
+    );
 
     return MaterialApp.router(
       title: 'FFBeast UI',
-      theme: AppTheme.dark,
+      theme: AppTheme.create(
+        accentColor: color,
+        fontFamily: settings.fontFamily,
+      ),
       routerConfig: appRouter,
       debugShowCheckedModeBanner: false,
-      locale: locale,
+      locale: settings.locale,
       localizationsDelegates: const [
         AppLocalizations.delegate,
         GlobalMaterialLocalizations.delegate,
