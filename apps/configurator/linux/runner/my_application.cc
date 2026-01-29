@@ -5,6 +5,8 @@
 #include <gdk/gdkx.h>
 #endif
 
+#include <desktop_multi_window/desktop_multi_window_plugin.h>
+#include <string.h>
 #include "flutter/generated_plugin_registrant.h"
 
 struct _MyApplication {
@@ -13,6 +15,77 @@ struct _MyApplication {
 };
 
 G_DEFINE_TYPE(MyApplication, my_application, GTK_TYPE_APPLICATION)
+
+static void window_utils_handle_method_call(
+    FlMethodChannel* channel, FlMethodCall* method_call, gpointer user_data) {
+  const gchar* method = fl_method_call_get_name(method_call);
+  FlValue* args = fl_method_call_get_args(method_call);
+  FlPluginRegistrar* registrar = FL_PLUGIN_REGISTRAR(user_data);
+
+  g_autoptr(FlMethodResponse) response = nullptr;
+
+  if (strcmp(method, "setAlwaysOnTop") == 0) {
+    bool always_on_top = fl_value_get_bool(args);
+    FlView* view = fl_plugin_registrar_get_view(registrar);
+    GtkWidget* toplevel = gtk_widget_get_toplevel(GTK_WIDGET(view));
+    if (GTK_IS_WINDOW(toplevel)) {
+      gtk_window_set_keep_above(GTK_WINDOW(toplevel), always_on_top);
+      response = FL_METHOD_RESPONSE(fl_method_success_response_new(nullptr));
+    }
+  } else if (strcmp(method, "setTitle") == 0) {
+    const char* title = fl_value_get_string(args);
+    FlView* view = fl_plugin_registrar_get_view(registrar);
+    GtkWidget* toplevel = gtk_widget_get_toplevel(GTK_WIDGET(view));
+    if (GTK_IS_WINDOW(toplevel)) {
+      gtk_window_set_title(GTK_WINDOW(toplevel), title);
+      response = FL_METHOD_RESPONSE(fl_method_success_response_new(nullptr));
+    }
+  } else if (strcmp(method, "close") == 0) {
+    FlView* view = fl_plugin_registrar_get_view(registrar);
+    GtkWidget* toplevel = gtk_widget_get_toplevel(GTK_WIDGET(view));
+    if (GTK_IS_WINDOW(toplevel)) {
+      gtk_window_close(GTK_WINDOW(toplevel));
+      response = FL_METHOD_RESPONSE(fl_method_success_response_new(nullptr));
+    }
+  }
+
+  if (response == nullptr) {
+    response = FL_METHOD_RESPONSE(fl_method_not_implemented_response_new());
+  }
+
+  fl_method_call_respond(method_call, response, nullptr);
+}
+
+static void set_window_icon(GtkWindow* window) {
+  g_autoptr(GError) error = nullptr;
+  g_autofree gchar* exe_path = g_file_read_link("/proc/self/exe", &error);
+  if (exe_path) {
+    g_autofree gchar* dir = g_path_get_dirname(exe_path);
+    g_autofree gchar* icon_path = g_build_filename(dir, "data", "flutter_assets", "assets", "images", "logo_app.png", nullptr);
+    if (g_file_test(icon_path, G_FILE_TEST_EXISTS)) {
+      gtk_window_set_icon_from_file(window, icon_path, nullptr);
+    }
+  }
+}
+
+static void register_custom_plugins(FlPluginRegistry* registry) {
+  g_autoptr(FlPluginRegistrar) registrar =
+      fl_plugin_registry_get_registrar_for_plugin(registry, "WindowUtilsPlugin");
+  g_autoptr(FlStandardMethodCodec) codec = fl_standard_method_codec_new();
+  FlMethodChannel* channel = fl_method_channel_new(
+      fl_plugin_registrar_get_messenger(registrar),
+      "com.sodevs.ffbeast/window_utils", FL_METHOD_CODEC(codec));
+  fl_method_channel_set_method_call_handler(
+      channel, window_utils_handle_method_call, g_object_ref(registrar), g_object_unref);
+
+  FlView* view = fl_plugin_registrar_get_view(registrar);
+  if (view != nullptr) {
+    GtkWidget* toplevel = gtk_widget_get_toplevel(GTK_WIDGET(view));
+    if (GTK_IS_WINDOW(toplevel)) {
+      set_window_icon(GTK_WINDOW(toplevel));
+    }
+  }
+}
 
 // Called when first Flutter frame received.
 static void first_frame_cb(MyApplication* self, FlView* view) {
@@ -53,15 +126,7 @@ static void my_application_activate(GApplication* application) {
   }
 
   // Load window icon
-  g_autoptr(GError) error = nullptr;
-  g_autofree gchar* exe_path = g_file_read_link("/proc/self/exe", &error);
-  if (exe_path) {
-    g_autofree gchar* dir = g_path_get_dirname(exe_path);
-    g_autofree gchar* icon_path = g_build_filename(dir, "data", "flutter_assets", "assets", "images", "logo_app.png", nullptr);
-    if (g_file_test(icon_path, G_FILE_TEST_EXISTS)) {
-      gtk_window_set_icon_from_file(window, icon_path, nullptr);
-    }
-  }
+  set_window_icon(window);
 
   gtk_window_set_default_size(window, 1280, 720);
 
@@ -85,6 +150,8 @@ static void my_application_activate(GApplication* application) {
   gtk_widget_realize(GTK_WIDGET(view));
 
   fl_register_plugins(FL_PLUGIN_REGISTRY(view));
+  register_custom_plugins(FL_PLUGIN_REGISTRY(view));
+  desktop_multi_window_plugin_set_window_created_callback(register_custom_plugins);
 
   gtk_widget_grab_focus(GTK_WIDGET(view));
 }

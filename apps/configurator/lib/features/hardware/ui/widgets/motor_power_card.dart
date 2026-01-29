@@ -6,7 +6,9 @@ import 'package:configurator/shared/state/hardware_state.dart';
 import 'package:configurator/core/models/hardware/hardware_setting_id.dart';
 
 class MotorPowerCard extends StatelessWidget {
-  const MotorPowerCard({super.key});
+  final double? width;
+
+  const MotorPowerCard({super.key, this.width});
 
   @override
   Widget build(BuildContext context) {
@@ -18,7 +20,7 @@ class MotorPowerCard extends StatelessWidget {
 
     return ConfigSection(
       title: l10n.groupMotor,
-      width: 400,
+      width: width,
       children: [
         ThemedSwitch(
           label: l10n.labelsFfbActive,

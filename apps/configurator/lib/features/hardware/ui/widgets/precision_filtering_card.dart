@@ -6,7 +6,9 @@ import 'package:configurator/shared/state/hardware_state.dart';
 import 'package:configurator/core/models/hardware/hardware_setting_id.dart';
 
 class PrecisionFilteringCard extends StatelessWidget {
-  const PrecisionFilteringCard({super.key});
+  final double? width;
+
+  const PrecisionFilteringCard({super.key, this.width});
 
   @override
   Widget build(BuildContext context) {
@@ -18,7 +20,7 @@ class PrecisionFilteringCard extends StatelessWidget {
 
     return ConfigSection(
       title: l10n.hwAdvanced,
-      width: 400,
+      width: width,
       children: [
         ThemedSlider(
           label: l10n.hwEncoderCpr,

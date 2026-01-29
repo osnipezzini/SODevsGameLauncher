@@ -6,7 +6,9 @@ import 'package:configurator/shared/state/hardware_state.dart';
 import 'package:configurator/core/models/hardware/hardware_setting_id.dart';
 
 class PidControllerCard extends StatelessWidget {
-  const PidControllerCard({super.key});
+  final double? width;
+
+  const PidControllerCard({super.key, this.width});
 
   @override
   Widget build(BuildContext context) {
@@ -20,7 +22,7 @@ class PidControllerCard extends StatelessWidget {
 
     return ConfigSection(
       title: l10n.groupPID,
-      width: 400,
+      width: width,
       children: [
         Text(
           l10n.groupPIDDesc,

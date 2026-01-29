@@ -5,7 +5,8 @@ import 'package:configurator/l10n/app_localizations.dart';
 import 'package:configurator/shared/state/settings_state.dart';
 
 class AppInfoCard extends StatelessWidget {
-  const AppInfoCard({super.key});
+  final double? width;
+  const AppInfoCard({super.key, this.width});
 
   @override
   Widget build(BuildContext context) {
@@ -14,7 +15,7 @@ class AppInfoCard extends StatelessWidget {
 
     return ConfigSection(
       title: l10n.appInfo,
-      width: 400,
+      width: width,
       children: [
         ThemedInfoRow(label: l10n.settingsVersion, value: settings.appVersion),
         ThemedInfoRow(label: "Controller SDK", value: settings.sdkVersion),

@@ -54,6 +54,7 @@ class InputsSection extends StatelessWidget {
                 return SizedBox(
                   width: actualCardWidth,
                   child: AxisMappingCard(
+                    index: axisIdx,
                     label: label,
                     liveValue: value.toDouble(),
                     onEdit: () {

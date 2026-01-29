@@ -21,10 +21,10 @@ class MonitorControlCard extends StatelessWidget {
     final l10n = AppLocalizations.of(context)!;
 
     return Container(
-      padding: const EdgeInsets.all(12),
+      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
       decoration: BoxDecoration(
         color: colors.bgCard,
-        borderRadius: BorderRadius.circular(16),
+        borderRadius: BorderRadius.circular(20),
         border: Border.all(color: colors.border),
       ),
       child: Row(
@@ -32,14 +32,17 @@ class MonitorControlCard extends StatelessWidget {
         children: [
           Row(
             children: [
+              StatusBadge(isConnected: isConnected),
+              const SizedBox(width: 12),
               Text(
                 l10n.labelsFfbActive,
-                style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                style: TextStyle(
+                  fontSize: 13,
                   fontWeight: FontWeight.w600,
                   color: colors.textMain,
                 ),
               ),
-              const SizedBox(width: 12),
+              const SizedBox(width: 8),
               Switch(
                 value: ffbEnabled,
                 onChanged: onFfbToggle,
@@ -50,7 +53,6 @@ class MonitorControlCard extends StatelessWidget {
               ),
             ],
           ),
-          StatusBadge(isConnected: isConnected),
         ],
       ),
     );

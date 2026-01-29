@@ -3,7 +3,8 @@ import 'package:shared_frontend/shared_frontend.dart';
 import 'package:configurator/l10n/app_localizations.dart';
 
 class MappingServiceCard extends StatelessWidget {
-  const MappingServiceCard({super.key});
+  final double? width;
+  const MappingServiceCard({super.key, this.width});
 
   @override
   Widget build(BuildContext context) {
@@ -13,7 +14,7 @@ class MappingServiceCard extends StatelessWidget {
 
     return ConfigSection(
       title: l10n.toolsMappingService,
-      width: 400,
+      width: width,
       children: [
         Text(
           l10n.toolsMappingDesc,

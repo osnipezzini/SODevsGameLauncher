@@ -1,0 +1,17 @@
+pub struct NativeHardwareSettings {
+    pub encoder_cpr: i32,
+    pub power_limit: i32,
+    pub braking_limit: i32,
+    pub amplifier_gain: i32,
+    pub pole_pairs: i32,
+    pub calibration_speed: i32,
+    pub calibration_magnitude: i32,
+    pub force_enabled: bool,
+    pub encoder_direction: i32,
+    pub force_direction: i32,
+    pub debug_torque: i32,
+    pub proportional_gain: i32,
+    pub integral_gain: i32,
+    pub position_smoothing: i32,
+    pub speed_buffer_size: i32,
+}

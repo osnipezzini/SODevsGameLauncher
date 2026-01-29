@@ -6,7 +6,8 @@ import 'package:configurator/l10n/app_localizations.dart';
 import 'package:configurator/shared/state/settings_state.dart';
 
 class AdvancedSettingsCard extends StatelessWidget {
-  const AdvancedSettingsCard({super.key});
+  final double? width;
+  const AdvancedSettingsCard({super.key, this.width});
 
   @override
   Widget build(BuildContext context) {
@@ -22,7 +23,7 @@ class AdvancedSettingsCard extends StatelessWidget {
 
     return ConfigSection(
       title: l10n.settingsAdvanced,
-      width: 400,
+      width: width,
       children: [
         Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,

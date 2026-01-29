@@ -3,6 +3,7 @@ import 'dart:developer' as developer;
 import 'package:logging/logging.dart' as logging;
 import '../core/models/log_entry.dart';
 import 'log_service.dart';
+import '../src/rust/api/simple.dart';
 
 class AppLogService implements LogService {
   final _logController = StreamController<LogEntry>.broadcast();
@@ -20,6 +21,48 @@ class AppLogService implements LogService {
       final entry = _mapFlutterRecord(record);
       _addLog(entry);
     });
+
+    // Listen to Rust logs
+    createLogStream().listen((logString) {
+      _parseAndAddRustLog(logString);
+    });
+  }
+
+  void _parseAndAddRustLog(String logString) {
+    // Expected format: "[LEVEL] message"
+    // e.g. "[INFO] Connected..."
+    final regex = RegExp(r'^\[(ERROR|WARN|INFO|DEBUG|TRACE)\] (.*)$');
+    final match = regex.firstMatch(logString);
+    var level = LogLevel.info;
+    var message = logString;
+
+    if (match != null) {
+      final levelStr = match.group(1);
+      message = match.group(2) ?? logString;
+      switch (levelStr) {
+        case 'ERROR':
+          level = LogLevel.error;
+          break;
+        case 'WARN':
+          level = LogLevel.warning;
+          break;
+        case 'DEBUG':
+        case 'TRACE':
+          level = LogLevel.debug;
+          break;
+        default:
+          level = LogLevel.info;
+      }
+    }
+
+    _addLog(
+      LogEntry(
+        timestamp: DateTime.now(),
+        level: level,
+        source: LogSource.backend,
+        message: message,
+      ),
+    );
   }
 
   void _addLog(LogEntry entry) {
@@ -36,7 +79,21 @@ class AppLogService implements LogService {
         '[BACKEND] ${entry.message}',
         name: 'rust',
         time: entry.timestamp,
+        level: _mapToDartLevel(entry.level),
       );
+    }
+  }
+
+  int _mapToDartLevel(LogLevel level) {
+    switch (level) {
+      case LogLevel.error:
+        return 1000;
+      case LogLevel.warning:
+        return 900;
+      case LogLevel.info:
+        return 800;
+      case LogLevel.debug:
+        return 500;
     }
   }
 

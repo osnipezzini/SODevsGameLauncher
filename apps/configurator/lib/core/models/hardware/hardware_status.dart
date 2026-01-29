@@ -1,10 +1,11 @@
+import 'firmware_version.dart';
+
 class HardwareStatus {
   final int position;
   final int torque;
   final int buttons;
   final List<int> adc;
-  final String?
-  firmwareVersion; // Simplified from complex object or kept as String
+  final FirmwareVersion firmwareVersion;
   final List<int>? deviceId;
   final List<int>? serialKey;
   final bool isRegistered;
@@ -14,7 +15,7 @@ class HardwareStatus {
     required this.torque,
     required this.buttons,
     required this.adc,
-    this.firmwareVersion,
+    required this.firmwareVersion,
     this.deviceId,
     this.serialKey,
     required this.isRegistered,
@@ -22,11 +23,12 @@ class HardwareStatus {
 
   // Default "Empty" status
   factory HardwareStatus.empty() {
-    return const HardwareStatus(
+    return HardwareStatus(
       position: 0,
       torque: 0,
       buttons: 0,
       adc: [],
+      firmwareVersion: FirmwareVersion.empty(),
       isRegistered: false,
     );
   }

@@ -4,6 +4,7 @@ import 'package:configurator/core/models/hardware/effect_settings.dart';
 import 'package:configurator/core/models/hardware/gpio_settings.dart';
 import 'package:configurator/core/models/hardware/hardware_settings.dart';
 import 'package:configurator/core/models/hardware/hardware_status.dart';
+import 'package:configurator/core/models/hardware/firmware_version.dart';
 import 'package:configurator/services/hardware_service.dart';
 import 'package:configurator/shared/state/hardware_state.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -42,6 +43,9 @@ class MockServiceForTest implements HardwareService {
   @override
   Future<void> updateHardwareSetting(int index, int value) async {}
 
+  @override
+  Future<void> enterDfu() async {}
+
   HandshakeData _defaultHandshake() {
     return const HandshakeData(
       status: HardwareStatus(
@@ -50,6 +54,12 @@ class MockServiceForTest implements HardwareService {
         buttons: 0,
         adc: [],
         isRegistered: true,
+        firmwareVersion: FirmwareVersion(
+          releaseType: 1,
+          major: 0,
+          minor: 0,
+          patch: 0,
+        ),
       ),
       hw: HardwareSettings(
         encoderCpr: 10,

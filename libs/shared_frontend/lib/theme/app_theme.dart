@@ -73,11 +73,16 @@ class AppTheme {
           fontWeight: FontWeight.w600,
           color: colors.textDim,
         ),
-        labelSmall: GoogleFonts.jetBrainsMono(
-          fontSize: 11,
-          fontWeight: FontWeight.w500,
-          color: colors.textDim,
-        ),
+        labelSmall: (fontFamily == 'system-ui')
+            ? const TextStyle(
+                fontSize: 11,
+                fontWeight: FontWeight.w500,
+              ).copyWith(color: colors.textDim)
+            : GoogleFonts.jetBrainsMono(
+                fontSize: 11,
+                fontWeight: FontWeight.w500,
+                color: colors.textDim,
+              ),
       );
     }
 

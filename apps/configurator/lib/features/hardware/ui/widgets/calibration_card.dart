@@ -6,7 +6,9 @@ import 'package:configurator/shared/state/hardware_state.dart';
 import 'package:configurator/core/models/hardware/hardware_setting_id.dart';
 
 class CalibrationCard extends StatelessWidget {
-  const CalibrationCard({super.key});
+  final double? width;
+
+  const CalibrationCard({super.key, this.width});
 
   @override
   Widget build(BuildContext context) {
@@ -18,7 +20,7 @@ class CalibrationCard extends StatelessWidget {
 
     return ConfigSection(
       title: l10n.hwCalibration,
-      width: 400,
+      width: width,
       children: [
         ThemedSlider(
           label: l10n.hwCalibrationSpeed,

@@ -3,7 +3,8 @@ import 'package:shared_frontend/shared_frontend.dart';
 import 'package:configurator/l10n/app_localizations.dart';
 
 class FfbDiagnosticsCard extends StatelessWidget {
-  const FfbDiagnosticsCard({super.key});
+  final double? width;
+  const FfbDiagnosticsCard({super.key, this.width});
 
   @override
   Widget build(BuildContext context) {
@@ -13,7 +14,7 @@ class FfbDiagnosticsCard extends StatelessWidget {
 
     return ConfigSection(
       title: l10n.toolsFfbDiagnostics,
-      width: 400,
+      width: width,
       children: [
         Text(
           l10n.toolsFfbDesc,

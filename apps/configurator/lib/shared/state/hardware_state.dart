@@ -6,6 +6,7 @@ import '../../core/models/hardware/hardware_settings.dart';
 import '../../core/models/hardware/effect_settings.dart';
 import '../../core/models/hardware/gpio_settings.dart';
 import '../../core/models/hardware/adc_settings.dart';
+import '../../core/models/hardware/hardware_setting_id.dart';
 import '../../core/enums/device_connection_state.dart';
 
 import 'package:logging/logging.dart';
@@ -91,18 +92,30 @@ class HardwareState extends ChangeNotifier {
   }
 
   Future<void> updateHardwareSetting(int index, int value) async {
-    // Optimistic update could happen here, but for now we wait for polling or re-handshake
-    // In a real scenario, we might update the local _hw copy immediately
     await _service.updateHardwareSetting(index, value);
-    // Ideally, we'd refetch settings or update local state
-    if (_hw != null) {
-      // Deep copy update logic (simplified for now)
-      if (index == 7) {
-        // ForceEnabled index assumed for example
-        _hw = _hw!.copyWith(forceEnabled: value);
-        notifyListeners();
-      }
+
+    final id = HardwareSettingId.fromValue(index);
+    if (_hw != null && id == HardwareSettingId.forceEnabled) {
+      _hw = _hw!.copyWith(forceEnabled: value);
+      notifyListeners();
     }
+    // We could add more optimistic updates here for other settings if needed
+  }
+
+  Future<void> reboot() async {
+    await _service.reboot();
+  }
+
+  Future<void> resetCenter() async {
+    await _service.resetCenter();
+  }
+
+  Future<void> saveToEeprom() async {
+    await _service.saveToEeprom();
+  }
+
+  Future<void> enterDfu() async {
+    await _service.enterDfu();
   }
 
   @override

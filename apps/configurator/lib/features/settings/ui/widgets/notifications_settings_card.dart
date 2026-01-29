@@ -3,9 +3,11 @@ import 'package:provider/provider.dart';
 import 'package:shared_frontend/shared_frontend.dart';
 import 'package:configurator/l10n/app_localizations.dart';
 import 'package:configurator/shared/state/settings_state.dart';
+import 'package:configurator/services/toast_service.dart';
 
 class NotificationsSettingsCard extends StatelessWidget {
-  const NotificationsSettingsCard({super.key});
+  final double? width;
+  const NotificationsSettingsCard({super.key, this.width});
 
   @override
   Widget build(BuildContext context) {
@@ -15,7 +17,7 @@ class NotificationsSettingsCard extends StatelessWidget {
 
     return ConfigSection(
       title: l10n.settingsNotifications,
-      width: 400,
+      width: width,
       children: [
         ThemedSelect<String>(
           label: l10n.settingsToastPosition,
@@ -56,28 +58,10 @@ class NotificationsSettingsCard extends StatelessWidget {
         const SizedBox(height: 16),
         ElevatedButton(
           onPressed: () {
-            ScaffoldMessenger.of(context).showSnackBar(
-              SnackBar(
-                content: Row(
-                  children: [
-                    Icon(Icons.check_circle, color: colors.bgMain, size: 20),
-                    const SizedBox(width: 12),
-                    Expanded(
-                      child: Text(
-                        l10n.testToastMessage,
-                        style: const TextStyle(fontWeight: FontWeight.w600),
-                      ),
-                    ),
-                  ],
-                ),
-                behavior: SnackBarBehavior.floating,
-                backgroundColor: colors.accent,
-                shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(12),
-                ),
-                margin: const EdgeInsets.all(24),
-                duration: const Duration(seconds: 3),
-              ),
+            context.read<ToastService>().showToast(
+              context,
+              l10n.testToastMessage,
+              icon: Icons.check_circle,
             );
           },
           style: ElevatedButton.styleFrom(

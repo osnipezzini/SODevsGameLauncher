@@ -39,10 +39,17 @@ class PinsPage extends StatelessWidget {
 
           return LayoutBuilder(
             builder: (context, constraints) {
-              final double cardWidth = (constraints.maxWidth > 800)
-                  ? (constraints.maxWidth - 48 - 24) /
-                        2 // 2 columns
-                  : constraints.maxWidth - 48; // 1 column
+              // LayoutBuilder constraints gives us the full available width.
+              // SingleChildScrollView padding: 24 horizontal (48 total)
+              // ConfigSection padding: 24 horizontal (48 total)
+              // Total horizontal reduction: 96
+              final double availableWidth = constraints.maxWidth - 96;
+
+              final double cardWidth =
+                  (availableWidth > 500) // Lower threshold for 2 columns
+                  ? (availableWidth - 24) /
+                        2 // 2 columns, 24 spacing
+                  : availableWidth; // 1 column
 
               return SingleChildScrollView(
                 padding: const EdgeInsets.all(24),

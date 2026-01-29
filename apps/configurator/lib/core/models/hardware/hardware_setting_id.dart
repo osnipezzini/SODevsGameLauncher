@@ -4,12 +4,12 @@ enum HardwareSettingId {
   directXConstant(2),
   directXPeriodic(3),
   totalEffectStrength(4),
-  motionRange(5),
+  motionRange(5, is16Bit: true),
   softStopStrength(6),
   softStopRange(7),
-  staticDampening(8),
-  softStopDampening(9),
-  dynamicDampening(10),
+  staticDampening(8, is16Bit: true),
+  softStopDampening(9, is16Bit: true),
+  dynamicDampening(10, is16Bit: true),
   integratedSpring(43),
 
   forceEnabled(11),
@@ -24,9 +24,9 @@ enum HardwareSettingId {
   encoderDirection(21),
   forceInvert(22),
   polePairs(23),
-  encoderCPR(24),
+  encoderCPR(24, is16Bit: true),
   pGain(25),
-  iGain(26),
+  iGain(26, is16Bit: true),
   resetCenterOnZ0(41),
 
   extensionMode(27),
@@ -38,13 +38,21 @@ enum HardwareSettingId {
   spiLatchDelay(32),
   spiClkPulseLength(33),
 
-  adcMin(34),
-  adcMax(35),
+  adcMin(34, is16Bit: true),
+  adcMax(35, is16Bit: true),
   adcButtonLow(36),
   adcButtonHigh(37),
   adcSmoothing(38),
   adcInvert(39);
 
   final int value;
-  const HardwareSettingId(this.value);
+  final bool is16Bit;
+  const HardwareSettingId(this.value, {this.is16Bit = false});
+
+  static HardwareSettingId? fromValue(int value) {
+    for (var id in HardwareSettingId.values) {
+      if (id.value == value) return id;
+    }
+    return null;
+  }
 }

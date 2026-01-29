@@ -41,4 +41,7 @@ abstract class HardwareService {
 
   /// Update a specific Hardware setting
   Future<void> updateHardwareSetting(int index, int value);
+
+  /// Enter DFU mode
+  Future<void> enterDfu();
 }

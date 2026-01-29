@@ -1,6 +1,7 @@
-import 'package:configurator/core/models/log_entry.dart';
 import 'package:flutter/material.dart';
 import 'package:shared_frontend/shared_frontend.dart';
+import 'package:configurator/core/models/log_entry.dart';
+import 'package:intl/intl.dart';
 
 class LogItem extends StatelessWidget {
   final LogEntry log;
@@ -10,6 +11,8 @@ class LogItem extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final colors = context.colors;
+    final timeStr = DateFormat('HH:mm:ss').format(log.timestamp);
+    final levelStr = log.level.toString().split('.').last.toUpperCase();
 
     return Padding(
       padding: const EdgeInsets.only(bottom: 4),
@@ -18,11 +21,11 @@ class LogItem extends StatelessWidget {
           style: const TextStyle(fontFamily: 'JetBrains Mono', fontSize: 12),
           children: [
             TextSpan(
-              text: "[${log.timestamp}] ",
+              text: "[$timeStr] ",
               style: TextStyle(color: colors.textDim),
             ),
             TextSpan(
-              text: "[${log.level.name.toUpperCase()}] ",
+              text: "[$levelStr] ",
               style: TextStyle(
                 color: _getLogLevelColor(log.level),
                 fontWeight: FontWeight.bold,

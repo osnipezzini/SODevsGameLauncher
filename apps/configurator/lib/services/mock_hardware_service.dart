@@ -6,6 +6,7 @@ import '../core/models/hardware/hardware_settings.dart';
 import '../core/models/hardware/effect_settings.dart';
 import '../core/models/hardware/gpio_settings.dart';
 import '../core/models/hardware/adc_settings.dart';
+import '../core/models/hardware/firmware_version.dart';
 
 import 'package:logging/logging.dart';
 
@@ -14,7 +15,6 @@ class MockHardwareService implements HardwareService {
   Timer? _simTimer;
   double _simTime = 0;
 
-  // ... (keep fields) ...
   // Internal mocked state
   HardwareStatus _currentStatus = HardwareStatus.empty();
 
@@ -52,7 +52,7 @@ class MockHardwareService implements HardwareService {
   );
 
   final GpioSettings _mockGpio = const GpioSettings(
-    pinMode: [0, 0, 0, 0],
+    pinMode: [0, 0, 0, 0, 0, 0],
     buttonMode: [0, 0],
     extensionMode: 0,
     spiMode: 0,
@@ -82,7 +82,12 @@ class MockHardwareService implements HardwareService {
         buttons: 0,
         adc: [100, 200, 300],
         isRegistered: true,
-        firmwareVersion: "Mock 1.0.0",
+        firmwareVersion: const FirmwareVersion(
+          releaseType: 1,
+          major: 0,
+          minor: 0,
+          patch: 0,
+        ),
       );
     });
   }
@@ -135,5 +140,11 @@ class MockHardwareService implements HardwareService {
   @override
   Future<void> updateHardwareSetting(int index, int value) async {
     _logger.info("MOCK: Updated HW $index to $value");
+  }
+
+  @override
+  Future<void> enterDfu() async {
+    _logger.info("MOCK: Entering DFU mode...");
+    await Future.delayed(const Duration(seconds: 1));
   }
 }

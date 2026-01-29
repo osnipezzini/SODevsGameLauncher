@@ -6,7 +6,8 @@ import 'maintenance/dfu_button.dart';
 import 'maintenance/factory_reset_button.dart';
 
 class MaintenanceCard extends StatelessWidget {
-  const MaintenanceCard({super.key});
+  final double? width;
+  const MaintenanceCard({super.key, this.width});
 
   @override
   Widget build(BuildContext context) {
@@ -16,18 +17,27 @@ class MaintenanceCard extends StatelessWidget {
 
     return ConfigSection(
       title: l10n.toolsMaintenance,
-      width: 400,
+      width: width,
       children: [
         Text(
           l10n.toolsMaintenanceDesc,
           style: fonts.labelSmall?.copyWith(color: colors.textDim),
         ),
         const SizedBox(height: 16),
-        RecalibrateButton(onPressed: () {}),
+        SizedBox(
+          width: double.infinity,
+          child: RecalibrateButton(onPressed: () {}),
+        ),
         const SizedBox(height: 12),
-        DfuButton(onPressed: () {}),
+        SizedBox(
+          width: double.infinity,
+          child: DfuButton(onPressed: () {}),
+        ),
         const SizedBox(height: 12),
-        FactoryResetButton(onPressed: () {}),
+        SizedBox(
+          width: double.infinity,
+          child: FactoryResetButton(onPressed: () {}),
+        ),
       ],
     );
   }

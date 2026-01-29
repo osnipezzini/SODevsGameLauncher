@@ -12,6 +12,7 @@ class ThemedSlider extends StatefulWidget {
   final String? tooltip;
   final bool showValue;
   final String? suffix;
+  final double? step;
 
   const ThemedSlider({
     super.key,
@@ -24,6 +25,7 @@ class ThemedSlider extends StatefulWidget {
     this.tooltip,
     this.showValue = true,
     this.suffix,
+    this.step,
   });
 
   @override
@@ -84,7 +86,9 @@ class _ThemedSliderState extends State<ThemedSlider> {
     // Assuming integer steps for now based on typical usage, but keeping double for flexibility.
 
     double steppedValue = newValue;
-    if (range > 10) {
+    if (widget.step != null) {
+      steppedValue = (newValue / widget.step!).roundToDouble() * widget.step!;
+    } else if (range > 10) {
       steppedValue = newValue.roundToDouble();
     }
 

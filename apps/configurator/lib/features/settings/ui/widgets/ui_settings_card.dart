@@ -5,7 +5,8 @@ import 'package:configurator/l10n/app_localizations.dart';
 import 'package:configurator/shared/state/settings_state.dart';
 
 class UiSettingsCard extends StatelessWidget {
-  const UiSettingsCard({super.key});
+  final double? width;
+  const UiSettingsCard({super.key, this.width});
 
   @override
   Widget build(BuildContext context) {
@@ -16,7 +17,7 @@ class UiSettingsCard extends StatelessWidget {
 
     return ConfigSection(
       title: l10n.settingsUI,
-      width: 400,
+      width: width,
       children: [
         ThemedSelect<String>(
           label: l10n.settingsLanguage,

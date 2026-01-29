@@ -23,36 +23,83 @@ class WheelVisual extends StatelessWidget {
     final double rotationRadians = rotationDegrees * (math.pi / 180.0);
 
     return Container(
-      height: 200,
-      padding: const EdgeInsets.all(16),
+      height: 220,
+      padding: const EdgeInsets.all(20),
       decoration: BoxDecoration(
         color: colors.bgCard,
-        borderRadius: BorderRadius.circular(16),
+        borderRadius: BorderRadius.circular(20),
         border: Border.all(color: colors.border),
-      ),
-      child: Stack(
-        alignment: Alignment.center,
-        children: [
-          Transform.rotate(
-            angle: rotationRadians,
-            child: SizedBox(
-              width: 140,
-              height: 140,
-              child: CustomPaint(
-                painter: WheelPainter(
-                  rimColor: const Color(0xFF222222),
-                  spokeColor: const Color(0xFF333333),
-                  markerColor: colors.accent,
-                ),
-              ),
-            ),
+        boxShadow: [
+          BoxShadow(
+            color: Colors.black.withValues(alpha: 0.2),
+            blurRadius: 20,
+            offset: const Offset(0, 10),
           ),
-          Text(
-            '${rotationDegrees.toStringAsFixed(1)}°',
-            style: AppTextStyles.monoDisplay.copyWith(
-              fontSize: 20,
-              color: colors.textMain,
-              shadows: [const Shadow(color: Colors.black54, blurRadius: 10)],
+        ],
+      ),
+      child: Column(
+        children: [
+          Expanded(
+            child: Stack(
+              alignment: Alignment.center,
+              children: [
+                // Background subtle circle
+                Container(
+                  width: 155,
+                  height: 155,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    border: Border.all(
+                      color: colors.border.withValues(alpha: 0.2),
+                      width: 1,
+                    ),
+                  ),
+                ),
+
+                // The Wheel
+                Transform.rotate(
+                  angle: rotationRadians,
+                  child: Container(
+                    width: 150,
+                    height: 150,
+                    decoration: const BoxDecoration(shape: BoxShape.circle),
+                    child: CustomPaint(
+                      painter: WheelPainter(
+                        rimColor: const Color(0xFF1A1A1A),
+                        spokeColor: const Color(0xFF2C2C2C),
+                        markerColor: colors.accent,
+                        accentGlow: colors.accentGlow,
+                      ),
+                    ),
+                  ),
+                ),
+
+                // Center readout (Floating)
+                Positioned(
+                  bottom: 0,
+                  child: Container(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 10,
+                      vertical: 4,
+                    ),
+                    decoration: BoxDecoration(
+                      color: Colors.black.withValues(alpha: 0.4),
+                      borderRadius: BorderRadius.circular(12),
+                      border: Border.all(
+                        color: colors.border.withValues(alpha: 0.3),
+                      ),
+                    ),
+                    child: Text(
+                      '${rotationDegrees.toStringAsFixed(1)}°',
+                      style: AppTextStyles.monoDisplay.copyWith(
+                        fontSize: 18,
+                        color: colors.textMain,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
+                  ),
+                ),
+              ],
             ),
           ),
         ],
