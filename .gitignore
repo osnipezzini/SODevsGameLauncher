@@ -38,3 +38,4 @@ apps/configurator/linux/flutter/generated_plugins.cmake
 apps/configurator/macos/Flutter/GeneratedPluginRegistrant.swift
 apps/configurator/windows/flutter/generated_plugin_registrant.cc
 apps/configurator/windows/flutter/generated_plugins.cmake
+apps/configurator/windows/flutter/generated_plugin_registrant.h
