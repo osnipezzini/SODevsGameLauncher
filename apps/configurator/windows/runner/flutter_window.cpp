@@ -32,7 +32,8 @@ void RegisterCustomPlugins(flutter::PluginRegistry *registry) {
               result) {
         // Safe to access registrar here because PluginRegistrarManager keeps it
         // alive
-        HWND hwnd = registrar->GetView()->GetNativeWindow();
+        HWND view_hwnd = registrar->GetView()->GetNativeWindow();
+        HWND hwnd = GetAncestor(view_hwnd, GA_ROOT);
 
         if (call.method_name() == "setAlwaysOnTop") {
           const auto *alwaysOnTop = std::get_if<bool>(call.arguments());
