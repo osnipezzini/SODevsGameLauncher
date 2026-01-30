@@ -32,4 +32,9 @@ dist/
 # Temporary / Agent
 .agent/
 tmp/
-generated_plugin.*
+apps/configurator/linux/flutter/generated_plugin_registrant.cc
+apps/configurator/linux/flutter/generated_plugin_registrant.h
+apps/configurator/linux/flutter/generated_plugins.cmake
+apps/configurator/macos/Flutter/GeneratedPluginRegistrant.swift
+apps/configurator/windows/flutter/generated_plugin_registrant.cc
+apps/configurator/windows/flutter/generated_plugins.cmake
